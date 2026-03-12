@@ -1,0 +1,924 @@
+<!DOCTYPE HTML>
+
+<html>
+
+	<!--<![endif]-->
+
+	<head>
+
+		<meta http-equiv="X-UA-Compatible" content="IE=Edge">
+
+		<meta charset="utf-8">
+
+		<!-- <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">		 -->
+
+		
+
+		<title>Qualitative Analysis (QA) Laboratory</title>
+
+		<link href="css/font.css" rel="stylesheet" type="text/css">
+
+		<link href="css/jquery-ui-1.10.2.custom.css" rel="stylesheet" type="text/css">
+
+		<link href="css/boilerplate.css" rel="stylesheet" type="text/css">
+
+		<link href="css/layoutStyle_V2.css" rel="stylesheet" type="text/css">
+
+		<link href="css/globalStyle.css" rel="stylesheet" type="text/css">
+
+		<link href="css/blue.monday/jplayer.blue.monday.css" rel="stylesheet" type="text/css">
+
+		<link href="css/exit.css" rel="stylesheet" type="text/css">
+
+		<link href="css/page.css" rel="stylesheet" type="text/css">
+
+		<link href="css/menu.css" rel="stylesheet" type="text/css">
+
+		<link href="css/templates/component.css" rel="stylesheet" type="text/css">
+
+		<!-- <link href="css/templates/assessment-page.css" rel="stylesheet" type="text/css">		 -->
+
+		<!--
+
+		To learn more about the conditional comments around the html tags at the top of the file:
+
+		paulirish.com/2008/conditional-stylesheets-vs-css-hacks-answer-neither/
+
+
+
+		Do the following if you're using your customized build of modernizr (http://www.modernizr.com/):
+
+		* insert the link to your js here
+
+		* remove the link below to the html5shiv
+
+		* add the "no-js" class to the html tags at the top
+
+		* you can also remove the link to respond.min.js if you included the MQ Polyfill in your modernizr build
+
+		-->
+
+	
+
+
+
+		<script src="jsfiles/libs/respond.min.js"></script>
+
+		<script src="jsfiles/libs/jquery-1.8.1.min.js"></script>
+
+		<script src="jsfiles/scripts/loadXML.js"></script>
+
+		<script src="jsfiles/scripts/main.js"></script>
+
+		<script src="jsfiles/scripts/navigation.js"></script>
+
+		
+
+		<script src="jsfiles/scripts/slider.js"></script>
+
+		
+
+		<script src="jsfiles/libs/jquery.jplayer.min.js"></script>
+
+		<script src="jsfiles/scripts/menu.js"></script>
+
+		<script src="jsfiles/libs/preloadjs-0.6.2.min.js"></script>
+
+		<script src="jsfiles/libs/jquery.ui.effect.js"></script>
+
+		<script src="jsfiles/libs/jquery.ui.effect-slide.js"></script>
+
+		<script src="jsfiles/libs/jquery.ui.core.js"></script> 
+
+		<script src="jsfiles/libs/jquery.ui.widget.js"></script>
+
+		<script src="jsfiles/libs/jquery.ui.progressbar.js"></script>
+
+		<script src="jsfiles/libs/jquery-ui-1.10.2.custom.min.js"></script>
+
+		<script src="jsfiles/libs/jquery.ui.touch-punch.js"></script>
+
+		<script src="jsfiles/libs/jquery.touchwipe.js"></script>
+
+		<script src="scormjs/BVScorm.js"></script>
+
+		<script src="jsfiles/scripts/xmltoobj.js"></script>
+
+		<script src="jsfiles/scripts/config.js"></script>
+
+		<script src="jsfiles/minified/TweenMax.min.js"></script> 
+
+		<script src="jsfiles/minified/TweenLite.min.js"></script>
+
+		<script src="jsfiles/minified/TimelineMax.min.js"></script>
+
+		<script src="jsfiles/minified/easing/EasePack.min.js"></script>
+
+		<script src="jsfiles/minified/plugins/CSSPlugin.min.js"></script>
+
+		<script src="jsfiles/minified/plugins/TextPlugin.min.js"></script>
+
+		<script src="jsfiles/libs/modernizr-latest.js"></script>
+
+		<!-- Used For The Animation purpose  -->
+
+		
+
+
+
+		<!-- Player and page level .js files to include -->
+
+		<!--<script src="intro/runtime.js"></script>-->
+
+
+
+		<script language="javascript" type="text/javascript">
+
+			var oXML;
+
+			var LabXml;
+
+			var CompoundXml;
+
+			var manifest = new Array();
+
+			var loader;
+
+			var	transcriptText;
+
+			var audioPath;
+
+			var isIE;
+
+			/*Prabhat Firefox showing launch issue with min size */
+
+			//self.innerWidth = 1006;
+
+			//self.innerHeight = 660;
+
+			/* Shweta K. modified the self.innerWidth and self.innerHeight for firefox*/
+
+			self.innerWidth = 1280;
+
+			self.innerHeight = 720;
+
+			
+
+			var size = [window.width,window.height]; 
+
+			(function ($) {
+
+				/* Detect touch support*/
+
+				$.support.touch = 'ontouchend' in document;
+
+				/* Ignore browsers without touch support*/
+
+				if (!$.support.touch) {					
+
+					return;
+
+				}				
+
+				var mouseProto = $.ui.mouse.prototype,
+
+					_mouseInit = mouseProto._mouseInit,
+
+					touchHandled;
+
+
+
+				function simulateMouseEvent (event, simulatedType) { /*use this function to simulate mouse event*/
+
+				/* Ignore multi-touch events*/
+
+					if (event.originalEvent.touches.length > 1) {
+
+					return;
+
+					}
+
+				event.preventDefault(); /*use this to prevent scrolling during ui use*/
+
+
+
+				var touch = event.originalEvent.changedTouches[0],
+
+					simulatedEvent = document.createEvent('MouseEvents');
+
+				/* Initialize the simulated mouse event using the touch event's coordinates */
+
+				simulatedEvent.initMouseEvent(
+
+					simulatedType,    /* type*/
+
+					true,             /* bubbles                    */
+
+					true,             /* cancelable                 */
+
+					window,           /* view                       */
+
+					1,                /* detail                     */
+
+					touch.screenX,    /* screenX                    */
+
+					touch.screenY,    /* screenY                    */
+
+					touch.clientX,    /* clientX                    */
+
+					touch.clientY,    /* clientY                    */
+
+					false,            /* ctrlKey                    */
+
+					false,            /* altKey                     */
+
+					false,            /* shiftKey                   */
+
+					false,            /* metaKey                    */
+
+					0,                /* button                     */
+
+					null              /* relatedTarget              */
+
+					);
+
+
+
+				/* Dispatch the simulated event to the target element*/
+
+				event.target.dispatchEvent(simulatedEvent);
+
+				}
+
+				mouseProto._touchStart = function (event) {
+
+				var self = this;
+
+				/* Ignore the event if another widget is already being handled*/
+
+				if (touchHandled || !self._mouseCapture(event.originalEvent.changedTouches[0])) {
+
+					return;
+
+					}
+
+				/* Set the flag to prevent other widgets from inheriting the touch event*/
+
+				touchHandled = true;
+
+				/* Track movement to determine if interaction was a click*/
+
+				self._touchMoved = false;
+
+				/* Simulate the mouseover event*/
+
+				simulateMouseEvent(event, 'mouseover');
+
+				/* Simulate the mousemove event*/simulateMouseEvent(event, 'mousemove');
+
+				/* Simulate the mousedown event*/
+
+				simulateMouseEvent(event, 'mousedown');
+
+				};
+
+
+
+				mouseProto._touchMove = function (event) {
+
+				/* Ignore event if not handled*/
+
+				if (!touchHandled) {
+
+					return;
+
+					}
+
+				/* Interaction was not a click*/
+
+				this._touchMoved = true;
+
+				/* Simulate the mousemove event*/
+
+				simulateMouseEvent(event, 'mousemove');
+
+				};
+
+				mouseProto._touchEnd = function (event) {
+
+				/* Ignore event if not handled*/
+
+				if (!touchHandled) {
+
+					return;
+
+				}
+
+				/* Simulate the mouseup event*/
+
+				simulateMouseEvent(event, 'mouseup');
+
+				/* Simulate the mouseout event*/
+
+				simulateMouseEvent(event, 'mouseout');
+
+				/* If the touch interaction did not move, it should trigger a click*/
+
+				if (!this._touchMoved) {
+
+				  /* Simulate the click event*/
+
+				  simulateMouseEvent(event, 'click');
+
+				}
+
+				/* Unset the flag to allow other widgets to inherit the touch event*/
+
+				touchHandled = false;
+
+				};
+
+				mouseProto._mouseInit = function () {
+
+				var self = this;
+
+				/* Delegate the touch handlers to the widget's element*/
+
+				self.element
+
+					.on('touchstart', $.proxy(self, '_touchStart'))
+
+					.on('touchmove', $.proxy(self, '_touchMove'))
+
+					.on('touchend', $.proxy(self, '_touchEnd'));
+
+
+
+				/* Call the original $.ui.mouse init method*/
+
+				_mouseInit.call(self);
+
+				};
+
+			})(jQuery);
+
+			
+
+			$(document).ready(function() {
+
+
+
+				//loader = new createjs.PreloadJS(false);
+
+				transcriptText = $('#id_transcriptBox #id_transcriptTextBG #transcripttext');
+
+	  			$('.gridContainer').css("visibility","hidden");
+
+				if (IsScrom) {
+
+					BVScorm_adlOnload();
+
+				}
+
+				
+
+				var screen_ht = $(window).height();
+
+				var screen_wd = $(window).width();
+
+
+
+				var preloader_ht = 32;
+
+				var preloader_wd = 32;
+
+				var padding_top = (screen_ht / 2) - preloader_ht;
+
+				var padding_left = (screen_wd / 2) - preloader_wd;
+
+				fnhideTranscript();
+
+				//fnperCacheSound(soundName);
+
+				isIE=($.browser.msie) ? true: false;
+
+				
+
+				$.ajax({
+
+					type : "GET",
+
+					url : 'xmls/mastercontent.xml',
+
+					dataType : ($.browser.msie) ? "text" : "xml",
+
+					success : function(data) {
+
+						xmlParser(data)
+
+					}
+
+				});
+
+				
+
+				/*
+
+				//Due to client content security policy we need to update loading
+
+				loader = new createjs.LoadQueue(true);
+
+				loader.on("complete", handleComplete);
+
+				loader.on("fileload", handlePlayerFileLoad);
+
+				loader.loadManifest(manifest, true);*/
+
+				
+
+				
+
+				var fontsize = 15;
+
+				$("body").css("font-size", 15);	
+
+				////Code to maintain ratio
+
+				resizeFrame();
+
+				jQuery.event.add(window, "load", resizeFrame);
+
+				jQuery.event.add(window, "resize", resizeFrame);
+
+				////End ratio.
+
+				//Added for slider functionality
+
+				
+
+				/**for safari**/
+
+				if((navigator.userAgent.indexOf('Mac OS X')))
+
+				{
+
+					var is_safari = navigator.userAgent.indexOf("Safari") > -1;
+
+					if(is_safari)
+
+					{
+
+						//$('#clsAudioOnBtn,#clsAudioOffBtn,.clsTransOnBtn,.clsTransOffBtn, .clsTransBtnDisable,#clsReplay,.clsPlay,.clsPause,.clsPlayDisable').css('margin-top','0.2%'); 
+
+					}
+
+				}
+
+				
+
+				if (jQuery.browser.msie && parseInt(jQuery.browser.version, 10) == 11) 
+
+				{
+
+						$("#btmFrame").css("height","5.4%")
+
+				}
+
+				
+
+				/**for safari till here**/
+
+				fnProgressBar();
+
+				
+
+			});
+
+			function handlePlayerFileLoad(event) {
+
+				var item = event.item; // A reference to the item that was passed in to the LoadQueue
+
+				//var type = item.type;
+
+				var percent
+
+				if(isNaN(event.id)){
+
+					percent = 0;
+
+				}else{
+
+					percent = Math.round((Number(event.id)+1)*100/manifest.length)
+
+				}
+
+				$(".loadingText").html("Loading Player "+percent+"%")
+
+			 }
+
+			function xmlParser(data) {
+
+				var xml;
+
+				if ( typeof data == "string") {
+
+					xml = new ActiveXObject("Microsoft.XMLDOM");
+
+					xml.async = false;
+
+					xml.loadXML(data);
+
+				} else {
+
+					xml = data;
+
+				}
+
+				oXML = $(xml);
+
+				readyflg = 4;
+
+				///fnXMLLoaded();
+
+				loadLabXml()
+
+			}
+
+			
+
+			function loadLabXml(){
+
+				fnLoadXMLFile("xmls/Lab.xml",function(oXML){
+
+					//success
+
+					LabXml = oXML
+
+					loadComponentXml()
+
+				},function(){
+
+					//errRefFunc
+
+				});
+
+			}
+
+			function loadComponentXml(){
+
+				fnLoadXMLFile("xmls/Compound.xml",function(oXML){
+
+					//success
+
+					CompoundXml = oXML
+
+					fnXMLLoaded()
+
+				},function(){
+
+					//errRefFunc
+
+				});
+
+			}
+
+
+
+			function fnXMLLoaded() {
+
+				//console.log("fnXMLLoaded")
+
+				fnCreateXMLObjArr();
+
+				fnCreatePreCacheArr();
+
+				fnAddPlayerEvents();
+
+				gCurrPageNum = 1;
+
+				audioPath = "media/audio/dummy"
+
+				initializeJplayer(audioPath)
+
+				//perCacheImagesAudio(); // Calling from IOS 
+
+			//------------------------------------------------------
+
+			//Resolve for after bookmarking the page is not get load
+
+			//Commented below line of code & added it in below handleComplete()
+
+			//fnCheckForBookMark();
+
+			//------------------------------------------------------
+
+				//$(".clsPreloader").hide();
+
+			}
+
+
+
+			function perCacheImagesAudio() {
+
+				
+
+				if (manifest.length > 0) {
+
+					//loader.loadManifest(manifest);
+
+				} else {
+
+					//fnLoadPage(gCurrMod, gCurrLess, gCurrTop, gCurrPage);
+
+				}
+
+			}
+
+
+
+			function handleComplete() {
+
+				//------------------------------------------------------
+
+				//Resolve for after bookmarking the page is not get load
+
+				if(!isBookMarkPopupShown){ // Added to show Bookmarking popup only once on IE8
+
+					fnCheckForBookMark();	
+
+				}	
+
+				//------------------------------------------------------
+
+				//lesson_location = "m1"
+
+				if(lesson_location!=undefined){
+
+					if(lesson_location==""){
+
+					
+
+							if(isIntroPage){
+
+							//$(".courseIntro").load('pages/html/intro.html');
+
+							$.get('pages/html/intro.html', {}, function(data, status, xhr) {
+
+								var a = window.location.href;
+
+								var b = a.split("?")[0];
+
+								var c = b.substr(0, b.lastIndexOf("/"))
+
+								var updatedData = data.replace(/pages\/(images|css|js|assets)+/g, c+"/pages/$1");
+
+								$(".courseIntro").html(updatedData);
+
+								//perCachePageImagesAudio();
+
+							});
+
+							//fShowCourse()
+
+							fnHidePreloader();
+
+							}else{
+
+								$('.gridContainer').css("visibility","visible");
+
+								if( lesson_location != undefined && lesson_location != "" ) {
+
+									fnJumpToPageByID(lesson_location);
+
+								} else {
+
+									fnLoadPage(gCurrMod, gCurrLess, gCurrTop, gCurrPage);
+
+								}
+
+							}
+
+					}else{
+
+						//fnHideIntro()
+
+						$('.gridContainer').css("visibility","visible");
+
+						if( lesson_location != undefined && lesson_location != "" ) {
+
+							fnJumpToPageByID(lesson_location);
+
+						} else {
+
+							fnLoadPage(gCurrMod, gCurrLess, gCurrTop, gCurrPage);
+
+						}
+
+					}
+
+					//$("body").css("background-color","#333333");
+
+				}else{
+
+					//$("body").css("background-color","#333333");
+
+					//fShowCourse()
+
+					//$(".courseIntro").load('pages/html/intro.html');
+
+					if(isIntroPage){
+
+						$.get('pages/html/intro.html', {}, function(data, status, xhr) {
+
+								var a = window.location.href;
+
+								var b = a.split("?")[0];
+
+								var c = b.substr(0, b.lastIndexOf("/"))
+
+								var updatedData = data.replace(/pages\/(images|css|js|assets)+/g, c+"/pages/$1");
+
+								$(".courseIntro").html(updatedData);
+
+								//perCachePageImagesAudio();
+
+							});
+
+					//$(".courseIntro").load('pages/homepage.html');
+
+					fnHidePreloader()
+
+					}else{
+
+					$('.gridContainer').css("visibility","visible");
+
+						if( lesson_location != undefined && lesson_location != "" ) {
+
+							fnJumpToPageByID(lesson_location);
+
+						} else {
+
+							fnLoadPage(gCurrMod, gCurrLess, gCurrTop, gCurrPage);
+
+						}
+
+					}
+
+				}
+
+			}
+
+		//*---------------------------------
+
+		// Added for Skip The Intro
+
+			function fShowCourse(){
+
+				$("body").css("");
+
+				fnHideIntro()
+
+				$('.gridContainer').css("visibility","visible");
+
+				fnLoadPage(gCurrMod, gCurrLess, gCurrTop, gCurrPage);
+
+			}
+
+			function fUnload()
+
+			{
+
+				if(IsScrom)
+
+				{
+
+					BVScorm_adlOnunload();
+
+				}
+
+			}
+
+			
+
+		</script>
+
+	</head>
+
+	<body style="" onunload="fUnload();">
+
+		<div class="player-container">
+
+			<!-- <div class="mockup"></div> -->
+
+			<div class="courseIntro" style="width:100%; height:100%;position: absolute;">
+
+			</div>
+
+			<div class="gridContainer clearfix">
+
+				<header name="topFrame" id="topFrame">
+
+					<div id="pgTitleFrame"></div>
+
+					<div id="clsHomeBtn" class="clshome" title="home">
+
+						<span class="clsHomeBtnText">Home</span>
+
+					</div>						
+
+					<div id="clsAudioOnBtn" title="Audio on/off"></div>						
+
+					<div id="clsAudioOffBtn" title="Audio on/off"></div>						
+
+					<div id="clsExitBtn" title="Exit">
+
+						<span class="clsExitBtnText">Exit</span>
+
+					</div>		
+
+					
+
+				</header>
+
+				<div id="contentContainer">
+
+					<div id="contentFrame"></div>
+
+				</div>
+
+				<div id="id_transcriptBox" class="draggable ui-widget-content">
+
+					<div id="id_transcriptTitle">
+
+						<div id="id_transcriptClose" title="Close"></div>
+
+					</div>
+
+					<div id="id_transcriptTextBG">
+
+						<div id="transcripttext"></div>
+
+					</div>
+
+				</div>
+
+					<div class="test_cation pgCationDisable"><span class="text_cation_test">Test the cation</span></div>	<!-- added for to view remaining cation test -->
+
+					<div class="test_anion pgAnionDisable"><span class="text_anion_test">Test the anion</span></div>	<!-- added for to view remaining anion test -->
+
+					<div class="test_Next_Solution pgUnknow_sol_Disable"><span class="text_unknown_solu">Test next solution</span></div>	<!-- added if all particular Compound tests Completed -->
+
+					
+
+				<footer name="btmFrame" id="btmFrame">					
+
+					<div id="audioDiv">
+
+						<audio id="audioplayer" autoplay style="audioPlayer" oncanplay="onAudioCanPlay()" onplay="onAudioStart()" >
+
+						</audio>
+
+					</div>
+
+					<div id="footerbuttons">
+
+						<div id="clsMnuBtn" class="deactivMenu" title="Menu"></div>
+
+						<div id="transcriptBtn" class="clsTransOnBtn enableTranscript" title="Transcript On/Off"><div class="transcriptHover"></div></div>
+
+						<div id="clsPlayPauseBtn" class="clsPlay" title="Play/Pause"></div>
+
+						<div id="clsReplay" title="Replay"></div>
+
+						<div id="id_sliderContainer" title="Slider"><div id="slider"></div></div>
+
+						<div id="clsBackBtn" class="clsDisBackBtn" title="Back"></div>
+
+						<div id="clsPageNumber"><div id="clsPageNoDisplay"></div></div>
+
+						<div id="clsNxtBtn" class="clsDisNxtBtn" title="Next"></div>
+
+					</div>
+
+				</footer>
+
+			</div>
+
+			<div class="clsPreloader">
+
+				<div class="clsPagePreloader">
+
+					<img src="media/images/player/loading.gif" class="clsPreloaderImg"/>
+
+				</div>
+
+			</div>
+
+			<div id="dummyBtn1" style=""><div id="dummyBtnBk1"></div></div>
+
+		</div>		
+
+	</body>
+
+</html>
+

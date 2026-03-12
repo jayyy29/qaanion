@@ -1,0 +1,1106 @@
+<!DOCTYPE HTML>
+<html>
+	<head>
+	
+	<title>TextBullet1</title>
+		
+	<style type="text/css">
+	body{
+		font-family:arial;
+	}
+.catCompound{  	/*tube liquid level increased after drops*/
+    position: absolute;
+	background: rgba(255,255,255,0.1);
+    border-bottom-left-radius: 14px;
+    border-bottom-right-radius: 14px;
+    padding: 1%;
+    width: 58.9%;
+    height: 20%;
+    bottom: 1.3%;
+    left: 18.5%;
+}
+.CLSSTXT{
+	top: 11%;
+	font-size: 208%;
+	color: #000;
+	left: 20%;
+}
+.clsClickLimwater{
+	background: url("pages/images/cation/Stud_Lab_test_tube.png") no-repeat;
+	background-size: 100% 100%;
+    position: absolute;
+    left: 67%;
+    height: 24.446%;
+    width: 3.75%;
+    bottom: 17.5%;
+	opacity:0.5;
+}
+
+.clsLitmusPaperMove{
+	background: url("pages/images/cation/litmus02.png") no-repeat;
+	background-size: 100% 100%;
+	position: absolute;
+    left: 23%;
+    top: 65%;
+    width: 5.938%;
+    height: 2.778%;
+    bottom: 17.5%;
+	display:none;
+}
+.clsLitmusBlue{
+	background: url("pages/images/cation/Blue_litmus.png") no-repeat;
+	background-size: 100% 100%;
+	position: absolute;
+    left: 67.2%;
+    top: 39%;
+    width: 5.938%;
+    height: 2.778%;
+    bottom: 17.5%;
+	display:none;
+}
+.clsLitmusTextPatch{
+	position: absolute;
+	width: 14.772%;
+    height: 4.762%;
+	text-align: center;
+	left: 76%;
+    border: 1px solid;
+    top: 39.5%;
+    background-color: #fff;
+	display:none;
+}
+.clsLitmusText{
+    display: table-cell;
+	vertical-align: middle;
+
+}
+.limeWaterText{
+	background: url("pages/images/anion/label05.png") no-repeat;
+	background-size: 100% 100%;
+	position: absolute;
+    left: 69.3%;
+    width: 13.432%;
+    height: 4.0112%;
+    top: 82.5%;
+    display: block;
+	z-index:11;
+}
+.dilAcitTubetext{
+	background: url("pages/images/anion/label03.png") no-repeat;
+	background-size: 100% 100%;
+	position: absolute;
+    left: 23%;
+    width: 24.766%;
+    height: 6.525%;
+    top: 73.1%;
+    display: none;
+	z-index:11;
+}
+.whitePPTtext{
+	background: url("pages/images/anion/label02.png") no-repeat;
+	background-size: 100% 100%;
+	position: absolute;
+	left: 69.7%;
+    width: 15.782%;
+    height: 6.5112%;
+    top: 72.9%;
+    display: none;
+	z-index:11;
+}
+.imgCO3_solu{
+	background: url("pages/images/cation/test_tube_with-pipe02.png") no-repeat;
+	background-size: 100% 100%;
+    position: absolute;
+    left: 46%;
+    width: 20.548%;
+    height: 24.862%;
+    top: 58.5%;
+    display: none;
+}
+.imgLimeWater_CO3{
+	background: url("pages/images/cation/test_tube_with-pipe03.png") no-repeat;
+	background-size: 100% 100%;
+    position: absolute;
+    left: 46%;
+    width: 23.672%;
+    height: 24.862%;
+    top: 58.5%;
+	opacity:0;
+}
+.clsTube_Holder{
+	background: url("pages/images/cation/test_tube_with-holder.png") no-repeat;
+	background-size: 100% 100%;
+    position: absolute;
+	top:56.3%;
+    left: 48.5%;
+    width: 16.329%;
+    height: 24.862%;
+	display:none;
+}
+.clsHolder{
+	background: url("pages/images/cation/test_tube_holder.png") no-repeat;
+	background-size: 100% 100%;
+    position: absolute;
+    top: 80.8%;
+    left: 79.6%;
+    width: 15.313%;
+    height: 2.64%;
+    display: block;
+}
+.clsflame{
+	background: url("pages/images/cation/flameS.png") no-repeat;
+	background-size: 300% 100%;
+    position: absolute;
+    left: 65.75%;
+    top: 63.6%;
+    width: 1.25%;
+    height: 5.418%;
+    display: none;
+}
+
+.dropperLiquid{
+
+
+}
+.disClick{
+	opacity:0.5;
+	cursor:default;
+}
+.dropperNaoh{
+	background: url("pages/images/cation/Stud_Lab_dropper.png") no-repeat;
+	background-size: 100% 100%;
+	position: absolute;
+	cursor:pointer;
+    top: 61%;
+    width: 3.672%;
+    height: 19.862%;
+
+}
+.dropperLimewater{
+	background: url("pages/images/cation/Stud_Lab_dropper.png") no-repeat;
+	background-size: 100% 100%;
+	position: absolute;
+    top: 61%;
+    width: 3.672%;
+    height: 19.862%;	
+	opacity:0.5;
+
+}
+
+.dropperNaoh{left: 37%;}
+.dropperLimewater{left: 8.6%;}
+
+.dropSecond{
+	background: url("pages/images/cation/Stud_Lab_drop.png") no-repeat;
+	background-size: 100% 100%;
+    position: absolute;
+    top: 50%;
+    width: 0.938%;
+    height: 2.640%;
+    left:54.35%;
+	display:none;
+}
+.drops{
+	background: url("pages/images/cation/Stud_Lab_drop.png") no-repeat;
+	background-size: 100% 100%;
+    position: absolute;
+    top: 50%;
+    width: 0.938%;
+    height: 2.640%;
+    left: 54.35%;
+	display:none;
+
+}
+.dropperNaoh .dropperTip{
+	background: url("pages/images/cation/Stud_Lab_dropper_level.png") no-repeat;
+	background-size: 100% 100%;
+	position: absolute;
+    top:40.2%;
+    width: 25.546%;
+    height: 1.4%;
+    left: 38.6%;
+}
+
+.compoundName{
+	position: absolute;
+    width: 100%;
+    top: 11%;
+    font-size: 125%;
+    font-weight: bold;
+    color: #000000;
+    text-align: center;
+}
+
+.firstPPT{
+	/*background: url("pages/images/cation/Observation/Stud_Lab_obser_01a.png") no-repeat;
+	background-size: 100% 100%;*/
+	width: 27%;
+    height: 5.5%;
+	z-index:10;
+    top: 93%;
+    left: 35%;
+	display: none;
+	position: absolute;
+
+}
+.observationTable{}
+.reagentNaoh{
+	background: url("pages/images/cation/Stud_Lab_Regnt_bottle.png") no-repeat;
+	background-size: 100% 100%;
+	position: absolute;
+	top: 67.4%;
+    width: 5.391%;
+    height: 15.139%;
+	left: 36.2%;
+	z-index:1;
+}
+.reagentNaoh{left: 36.2%;}
+.secondPPT{
+	position: absolute;
+    width: 35.485%;
+    height: 17%;
+	z-index:10;
+    top: 82.1%;
+    left: 31%;
+	display: none;
+}
+.thirdPPT{
+	position: absolute;
+	width: 44.344%;
+    height: 20.667%;
+	z-index:10;
+	top: 79.1%;
+    left: 26.7%;
+	display: none;
+}
+.tube{
+	background: url("pages/images/cation/Stud_Lab_test_tube.png") no-repeat;
+	background-size: 100% 100%;
+    position: absolute;
+    left: 53%;
+    height: 24.446%;
+    width: 3.75%;
+    bottom: 17.5%;
+}
+.tubeBubbles{
+	/* border: 1px solid; */
+    float: left;
+    width: 0%;
+    width: 20%;
+    height: 100%;
+    background: red;
+    border-radius: 100%;
+	border-bottom-right-radius: 0px;
+    border-bottom-left-radius: 0px;
+}
+.catCompound .tubeBubCon{
+	background: url("pages/images/cation/Stud_Lab_test_tube_level.png") no-repeat;
+	background-size: 100% 100%;
+	width: 100%;
+    height: 0.313em;
+    position: absolute;
+    top: -8%;
+    left: 0.1%;
+}
+.clsBubbles{
+	background: url('pages/images/cation/bubbleS.png') no-repeat;
+	background-size: 2600% 100%;
+	position: absolute;
+    width: 100%;
+    height:100%;
+    left: 0%;
+    top: 0%;
+	display:none;
+}
+.imgCO3_bubble{
+	background: url('pages/images/cation/rubberTubeBubbleS.png') no-repeat;
+	background-size: 2600% 100%;
+	position: absolute;
+	width: 3.1em;
+    height:38.25%;
+    left: 4%;
+    top: 59%;
+	display:block;
+}
+.imgLimeWater_CO3_bubbleS1{
+	background: url('pages/images/cation/rubberTubeBubbleS.png') no-repeat;
+	background-size: 2600% 100%;
+	position: absolute;
+	width: 3.1em;
+    height:38.25%;
+    left: 1.7%;
+    top: 59%;
+	display:block;
+}
+.imgLimeWater_CO3_bubbleS1_WhitePPt{
+	background: url('pages/images/cation/test_tube_with-pipe06_white.png') no-repeat;
+	background-size: 100% 100%;
+    position: absolute;
+    left: 46%;
+    width: 23.672%;
+    height: 24.862%;
+    top: 58.5%;
+	opacity:0;
+}
+.imgLimeWaterBubbbleS{
+	background: url('pages/images/cation/limewaterS.png') no-repeat;
+	background-size: 2600% 100%;
+	position: absolute;
+	width: 1.223em;
+    height: 1.8em;
+    left: 17.2em;
+    top: 6.2em;
+	display:block;
+}
+.clsClickLimwater .limwaterBubCon{
+	background: url("pages/images/cation/Stud_Lab_test_tube_level.png") no-repeat;
+	background-size: 100% 100%;
+    top: 72.8%;
+    width: 62.5%;
+    height: 0.313em;
+    position: absolute;
+    left: 19%;
+	
+	
+}
+.seePhotos{
+	background: url("pages/images/cation/Stud_Lab_see_photo_nr.png") no-repeat;
+	background-size: 100% 100%;
+	width: 7.735%;
+    height: 11.945%;
+    position: absolute;
+    top: 70%;
+    left: 60%;
+	display:none;
+}
+.seePhotosHover{
+	background: url("pages/images/cation/Stud_Lab_see_photo_ovr.png") no-repeat;
+	background-size: 100% 100%;
+	width: 7.735%;
+    height: 11.945%;
+    position: absolute;
+    top: 70%;
+    left: 12%;
+	cursor:pointer;
+	display:none;
+}
+.no-touch .imgClose:hover {
+	background: url("pages/images/cation/Stud_Lab_close_ovr.png") no-repeat;
+    background-size: 100% 100%;
+}
+.vapours{
+	background: url('pages/images/cation/vapours.png') no-repeat;
+	background-size: 8000% 100%;
+	position: absolute;
+    width: 6.763em;
+    height: 90.505%;
+    left: -67.3%;
+    top: -29%;
+    z-index: 1;
+	display:none;
+}
+.wrapper{
+	position:absolute;
+	width:100%;
+	height:100%;
+	background-color:grey;
+	left:0%;
+	top:0%;
+	display:none;
+	z-index:1;
+}	
+.imgPopup{
+    background-size: 100% 100%;
+    position: absolute;
+    width: 79%;
+    height: 87.6%;
+    left: 10.5%;
+    top: 6.1%;	
+}	
+.imgClose{
+	background: url("pages/images/cation/Stud_Lab_close_nr.png") no-repeat;
+	background-size: 100% 100%;
+	width: 3.758%;
+    height: 6.025%;
+    position: absolute;
+    top: 0.5%;
+    left: 96%;
+	cursor:pointer;
+
+}	
+.reagentNaoh a{
+	position: absolute;
+    top: 61.5%;
+    width: 100%;
+    color: white;
+    font-size: 81.3%;
+    text-align: center;
+}
+
+.testCompleted{
+	position: absolute;
+    font-size: 130%;
+    color: #e50b0b;
+    bottom: 4%;
+    text-align: center;
+    width: 100%;
+	display:none;
+}
+.instrText1{
+	position: relative;
+	text-align:center;
+    top: 92%;
+    font-size: 130%;
+    color: #e50b0b;
+	display:block;
+}
+.instrText2{
+	position: relative;
+	text-align:center;
+    top: 92%;
+    font-size: 130%;
+    color: #e50b0b;
+	display:none;
+}
+.instrText3{
+	position: relative;
+	text-align:center;
+    top: 92%;
+    font-size: 130%;
+    color: #e50b0b;
+	display:none;
+}
+.instrText4{
+	position: relative;
+	text-align:center;
+    top: 92%;
+    font-size: 130%;
+    color: #e50b0b;
+	display:none;
+}
+
+table{
+	width: 34%;
+    top: 22%;
+	position:absolute;
+    left: 1%;
+    border-collapse: collapse;
+	background-color:#ffffff;
+	font-size:100% !important;
+	font-family:arial;
+}
+th, td {
+    padding: 2.2%;
+    text-align: left;
+	width: 15%;
+	border: 1px solid black;
+}
+.firstRow{
+	text-align:center;
+	color:#ffffff;
+	background-color:#555555;
+}
+tr{
+	position: relative;
+    height:2em;
+	/*font-size: 115%;*/
+	
+}
+.clsCationTable, .clsAnaionTable{ 
+	display:none;
+}
+.row1{
+	display:none;
+}.row2{
+	display:none;
+}
+.solutionPatch{
+	background: url(pages/images/cation/Stud_Lab_sol_patch.png) no-repeat;
+    background-size: 100% 100%;
+    position: absolute;
+    width: 19.26%;
+    height: 17%;
+    left: 79%;
+    top: 26%;
+	display:none;
+}
+.submitBtn{
+	width: 42.9%;
+    height: 30.2%;
+    position: absolute;
+    top: 64.6%;
+    border-radius: 0.5em;
+    text-align: center;
+    display: table;
+    left: 6%;
+	background-color:grey;
+}
+.solText{
+	position: absolute;
+    top: 9.2%;
+    left: 5%;
+    font-size: 120%;
+
+}
+.submitText{
+	height: 100%;
+    width: 100%;
+    display: table-cell;
+    vertical-align: middle;
+    font-size: larger;
+    color: white;
+}
+.submitBtnEnable{
+	background: #0D5971;
+	cursor:pointer;
+	
+}
+.submitBtnEnable:Hover{
+	background: #c99119;
+}
+.tryAgainBtn{
+	width: 42.9%;
+    height: 30.2%;
+    position: absolute;
+    top: 64.6%;
+    border-radius: 0.5em;
+    text-align: center;
+    display: table;
+    left: 6%;
+    background: #0D5971;
+    cursor: pointer;
+	display:none;
+}
+.tryAgainText{
+	height: 100%;
+    width: 100%;
+    display: table-cell;
+    vertical-align: middle;
+    font-size: larger;
+    color: white;
+	left: 0%;
+    top: 12%;
+    position: absolute;
+}
+.dropDownList{
+	position: absolute;
+    left: 5.7%;
+    top: 31%;
+    height: 26%;
+    width: 88%;
+	z-index:1;
+	/*cursor:pointer;*/
+}
+/*.dropDownList .clsOptions{
+	cursor:pointer !important;
+}*/
+
+.firstAttemptMade, .corrMsg, .incorrMsg{
+	position: absolute;
+    text-align: left;
+    top: 44%;
+    width: 19.2%;
+    left: 79.1%;
+    font-size: 106%;
+    color: #e50b0b;
+	z-index:1;
+    display: none;
+}
+.corrMsg{
+    color: green;
+}
+.goToHome{
+	position: relative;
+	text-align:center;
+    top: 92%;
+    font-size: 130%;
+    color: #e50b0b;
+	display:none;
+}
+.reagentLimewater{
+	background: url("pages/images/cation/Stud_Lab_Regnt_bottle.png") no-repeat;
+	background-size: 100% 100%;
+	position: absolute;
+	top: 67.4%;
+    width: 5.391%;
+    height: 15.139%;
+	z-index:1;	
+	opacity:0.5;
+}
+.reagentLimewater{
+	left: 7.8%;
+}
+.reagentLimewater a {
+    position: absolute;
+    top: 62.5%;
+    width: 100%;
+    color: white;
+    font-size: 81.3%;
+    text-align: center;
+}
+.reagentAqAgNO3{
+	background: url("pages/images/cation/Stud_Lab_Regnt_bottle03.png") no-repeat;
+	background-size: 100% 100%;
+	position: absolute;
+	top: 60.9%;
+    width: 5.547%;
+    height: 21.8%;
+    left:  14.9%;
+	z-index:1;
+	opacity: 0.5;
+}
+.reagentAqAgNO3 a {
+    position: absolute;
+    top: 72.5%;
+    width: 100%;
+    color: white;
+    font-size: 81.3%;
+    text-align: center;
+}
+.reagentAqAgNH3{
+	background: url("pages/images/cation/Stud_Lab_Regnt_bottle04.png") no-repeat;
+	background-size: 100% 100%;
+	position: absolute;
+	top: 60.9%;
+    width: 5.547%;
+    height: 22%;
+    left: 22%;
+	z-index:1;
+	opacity: 0.5;
+}
+.reagentAqAgNH3 a {
+    position: absolute;
+    top: 72.5%;
+    width: 100%;
+    color: white;
+    font-size: 81.3%;
+    text-align: center;
+}
+.reagentBaNO3{
+	background: url("pages/images/cation/Stud_Lab_Regnt_bottle04.png") no-repeat;
+	background-size: 100% 100%;
+	position: absolute;
+	top: 60.9%;
+    width: 5.547%;
+    height: 21.8%;
+    left: 29.1%;
+	z-index:1;
+	opacity: 0.5;
+}
+.reagentBaNO3 a {
+    position: absolute;
+    top: 72.5%;
+    width: 100%;
+    color: white;
+    font-size: 81.3%;
+    text-align: center;
+}
+
+.reagentKMNO4{
+	background: url("pages/images/cation/Stud_Lab_Regnt_bottle03.png") no-repeat;
+	background-size: 100% 100%;
+	position: absolute;
+	top: 60.9%;
+    width: 5.547%;
+    height: 21.8%;
+    left: 72.6%;
+	z-index:1;
+	opacity: 0.5;
+}
+.reagentKMNO4 a {
+    position: absolute;
+    top: 72.5%;
+    width: 100%;
+    color: white;
+    font-size: 81.3%;
+    text-align: center;
+}
+.reagent_AqNaOH{
+	background: url("pages/images/cation/Stud_Lab_Regnt_bottle04.png") no-repeat;
+	background-size: 100% 100%;
+	position: absolute;
+	top: 60.8%;
+    width: 5.547%;
+    height: 21.806%;
+    left: 79.2%;
+    z-index: 1;
+}
+.reagent_AqNaOH a {
+    position: absolute;
+    top: 73.8%;
+    width: 100%;
+    color: white;
+    font-size: 81.3%;
+    text-align: center;
+}
+
+.clsAlBowl {
+    background: url(pages/images/cation/aluminium_foil_bottle.png) no-repeat;
+    background-size: 100% 100%;
+    position: absolute;
+    left: 85.8%;
+    width: 5.548%;
+    height: 12.778%;
+    bottom: 17.5%;
+    display: block;
+}
+.clsLitmusBowl {
+    background: url(pages/images/cation/litmus_bottle_fade.png) no-repeat;
+    background-size: 100% 100%;
+    position: absolute;
+    left: 92.4%;
+    width: 5.548%;
+    height: 12.778%;
+    bottom: 17.5%;
+    display: block;
+}
+#clsHomeBtnPg{
+	display:none;
+}
+    </style>
+	
+	<script>
+		//var audioPath = "pages/audio/Topic01/T01P01/T01P01";
+		var audioPath = ""
+		var currCue = 0;
+		var dropDownVal;
+		var dropDownValSelected;
+		var currAttempt=1;
+		var attemptsCount =2;
+		
+		manifest = [{src:'pages/images/cation/01_Stud_options_base.png', id:'1'},
+						{src:'pages/images/cation/01_Stud_radio_btn_dwn.png', id:'2'},
+						{src:'pages/images/cation/01_Stud_radio_btn_nr.png', id:'3'},
+						{src:'pages/images/cation/aluminium_foil.png', id:'4'},
+						{src:'pages/images/cation/aluminium_foil_bottle.png', id:'5'},
+						{src:'pages/images/cation/Blue_litmus.png', id:'6'},
+						{src:'pages/images/cation/burner1_new.png', id:'7'},
+						{src:'pages/images/cation/burner2.png', id:'8'},
+						{src:'pages/images/anion/label05.png', id:'9'},
+						{src:'pages/images/anion/label02.png', id:'10'},
+						{src:'pages/images/anion/label03.png', id:'11'},
+						{src:'pages/images/cation/flameS.png', id:'12'},
+						{src:'pages/images/cation/vapours.png', id:'13'},
+						{src:'pages/images/cation/litmus.png', id:'14'},
+						{src:'pages/images/cation/litmus02.png', id:'15'},
+						{src:'pages/images/cation/litmus_bottle_fade.png', id:'16'},
+						{src:'pages/images/cation/pach.png', id:'17'},
+						{src:'pages/images/cation/pipe.png', id:'18'},
+						{src:'pages/images/cation/Stud_Lab_close_nr.png', id:'19'},
+						{src:'pages/images/cation/Stud_Lab_close_ovr.png', id:'20'},
+						{src:'pages/images/cation/Stud_Lab_drop.png', id:'21'},
+						{src:'pages/images/cation/Stud_Lab_dropper.png', id:'22'},
+						{src:'pages/images/cation/Stud_Lab_dropper_level.png', id:'23'},
+						{src:'pages/images/cation/Stud_Lab_home_nr.png', id:'24'},
+						{src:'pages/images/cation/Stud_Lab_home_ovr.png', id:'25'},
+						{src:'pages/images/cation/Stud_Lab_Regnt_bottle.png', id:'26'},
+						{src:'pages/images/cation/Stud_Lab_see_photo_nr.png', id:'27'},
+						{src:'pages/images/cation/Stud_Lab_see_photo_ovr.png', id:'28'},
+						{src:'pages/images/cation/Stud_Lab_sol_patch.png', id:'29'},
+						{src:'pages/images/cation/Stud_Lab_test_tube.png', id:'30'},
+						{src:'pages/images/cation/Stud_Lab_test_tube_.png', id:'31'},
+						{src:'pages/images/cation/Stud_Lab_test_tube_level.png', id:'32'},
+						{src:'pages/images/cation/test_tube_holder.png', id:'33'},
+						{src:'pages/images/cation/test_tube_with-holder.png', id:'34'},
+						{src:'pages/images/cation/test_tube_with-pipe.png', id:'35'},
+						{src:'pages/images/cation/Stud_Lab_Regnt_bottle04.png', id:'36'},
+						{src:'pages/images/cation/Stud_Lab_Regnt_bottle03.png', id:'37'},
+						{src:'pages/images/cation/test_tube_with-pipe02.png', id:'38'},
+						{src:'pages/images/cation/test_tube_with-pipe03.png', id:'39'}
+					];
+		var updateContentArray = [
+			{time:"0", show:"", hide:"", event:"", transcript:"Video provides a powerful way to help you prove your point. When you click Online Video, you can paste in the embed code for the video you want to add."},
+			{time:"1", show:"", hide:"", event:"", transcript:""},
+
+			
+		];
+		function fnAudioFinishItemComp(){	
+			fnAudioFinishPageComp();
+			fnUpdatePageCompletionCounter(0);
+			applyEvents();
+		}
+		
+		$(document).ready(function(){
+			$(".dropper.dropperLimewater").off("click");
+			fnAnionSolutionDynamicList();
+			var timeLine_bub = TweenMax.to('.imgCO3_bubble',1,{repeat:-1,backgroundPosition:"100% 0%",ease:SteppedEase.config(25)});
+			var timeLine_bub = TweenMax.to('.imgLimeWater_CO3_bubbleS1',1,{repeat:-1,backgroundPosition:"100% 0%",ease:SteppedEase.config(25)});
+			var timeLine_imgLimeWaterBubbbleS = TweenMax.to('.imgLimeWaterBubbbleS',1,{repeat:-1,backgroundPosition:"100% 0%",ease:SteppedEase.config(25)});
+			if(IdentityShown == "no"){
+				$(".compoundName").html("Unknown Compound "+selectedCompoundId+": Testing for Anion");
+			}else{
+				//$(".compoundName").html(selectedCompoundObj.find("Formula").text()+": Testing for CO<sub>3</sub><sup>2-</sup>");
+				$(".compoundName").html("Testing for CO<sub>3</sub><sup>2-</sup>");
+				
+			}
+			fnAudioFinishItemComp();
+		});
+		
+		function applyEvents()
+		{
+			$(".seePhotosHover").unbind("click").bind("click",openIMgPopup);
+			$(".imgClose").unbind("click").bind("click",closeIMgPopup);
+			
+		}
+		
+		function openIMgPopup()
+		{
+			$(".wrapper").show();
+			
+			
+		}
+		
+		function closeIMgPopup()
+		{
+			$(".wrapper").hide();
+		}
+		
+		$(".submitBtn").bind("click", onDropDownClick);
+		
+		//custom dropdown start here
+		
+		$(".clsClickSelect").bind("click",customDropClick);
+		
+		function customDropClick(){
+			//$(".arrow-up").hide();
+			$(".clsSelectOptions").toggle();
+			$(".dropDownBlocker").toggle();
+            $(".clsClickSelect").find(".arrow-up, .arrow-down").toggle();
+			$(".arrow-down").show();
+		}
+		$(".dropDownBlocker").click(function(){
+			$(".clsSelectOptions").hide();
+			$(".dropDownBlocker").hide();
+            $(".clsClickSelect").find(".arrow-up, .arrow-down").hide();
+			$(".arrow-down").show();
+		})
+		$(".clsOptions").bind("click",function(){
+			dropDownVal = $(this).attr("value");
+			$(".clsClick").html($(this).html());
+			$(".clsSelectOptions").hide();
+			$(".dropDownBlocker").hide();
+			if( dropDownVal == '-1')
+				{
+					$(".submitBtn").removeClass("submitBtnEnable");
+				}
+				else{
+					$(".submitBtn").addClass("submitBtnEnable");
+				}
+		
+		});
+		
+			$(".tryAgainBtn").bind("click",function(){
+				$(".firstAttemptMade").hide();
+				//$(".dropDownList").prop("disabled", false).css("cursor","pointer");  
+				$(".clsClickSelect").css("cursor","pointer").bind("click", customDropClick);  
+				$(this).hide();
+				$(".submitBtn").show();
+			});
+		
+		function onDropDownClick()
+		{
+			if($(this).hasClass("submitBtnEnable")){
+				$(this).removeClass("submitBtnEnable");
+				//dropDownVal = $('.dropDownList :selected').attr("value");
+				currAttempt++;				
+				if( dropDownVal == '2')
+				{	
+					$(".corrMsg").show();	
+					$(".clsClickSelect").unbind("click").css("cursor","default");   
+					$(".arrow-up, .arrow-down").css("cursor","default");   
+					
+						if(currentClick == "dropperNaoh") //test completed for particular compounds
+						{
+								anionTestCmpltFlg = true;
+								/*if(cationTestCmpltFlg){
+									fnNext_UknownSol(); //Test next unknown solution
+								}else{
+									fnTest_Cation(); //show cation 
+								}*/
+								fnTest_Cation(); //show cation 
+						}
+				}else{
+					
+					
+					if(currAttempt > attemptsCount){
+						$(".incorrMsg").show();
+						
+					$(".clsClickSelect").unbind("click").css("cursor","default");  
+						$(".arrow-up .arrow-down").css("cursor","default");    
+						
+							if(currentClick == "dropperNaoh") //test completed for particular compounds
+							{
+								
+								anionTestCmpltFlg = true;
+								/*if(cationTestCmpltFlg){
+									fnNext_UknownSol(); //Test next unknown solution
+								}else{
+									fnTest_Cation(); //show cation 
+								}*/
+								fnTest_Cation(); //show cation 
+							}
+					}else{
+						$(".firstAttemptMade").show();
+						$(".submitBtn").hide();
+						$(".tryAgainBtn").show();
+						$(".clsClickSelect").unbind("click").css("cursor","default");  
+						$(".arrow-up, .arrow-down").css("cursor","default");  
+					}
+
+				}
+			}
+			
+		}
+	
+	 $(".clsSelectOptions").hover(
+		  function () {
+			 $('.clsOptions').stop(true, true).slideDown('medium');
+		  }, 
+		  function () {
+			 $('clsOptions').stop(true,true).slideUp('medium');
+	 });
+	
+		</script>
+		<script src="pages/jsfiles/anion_Ammonium_Carbonate.js"></script>
+	</head>
+	
+	<body>
+		
+  <!-- <div class="mockup"></div>   -->
+		<div class="pg-pageContent" UNSELECTABLE = "on">
+			<div class="wrapper">
+				<div class="imgPopup">
+						<div class="imgClose" title="Close"></div>
+				</div>
+			</div>
+				<!-- <div class="seePhotos"></div> -->
+				<div class="seePhotosHover"></div>
+					<div class="reagentLimewater"><a>Limewater</a>
+						<div class="limwaterBubCon"></div>
+					</div>
+					<div class="reagentAqAgNO3"><a>aq.AgNO<sub>3</sub></a></div>
+					<div class="reagentAqAgNH3"><a>aq.NH<sub>3</sub></a></div>
+					<div class="reagentBaNO3"><a>Ba(NO<sub>3</sub>)<sub>3</sub></a></div>
+					<div class="reagentNaoh"><a>HNO<sub>3</sub></a></div>
+					<div class="reagentKMNO4"><a>KMnO<sub>4</sub></a></div>
+					<div class="reagent_AqNaOH disClick"><a>NaOH</a></div>
+					<div class="clsAlBowl"></div>
+					<div class="clsLitmusBowl"></div>
+			<div class="drops"></div>
+			<div class="dropSecond"></div>
+			<div class="tube">
+				<div class="inPPT">
+							<div class="PPT firstPPT"></div>
+							<div class="PPT secondPPT"></div>
+							<div class="PPT thirdPPT"></div>
+						</div>
+				<div class="catCompound">
+									<div class="clsBubbles"></div>
+					<div class="tubeBubCon">
+						
+					</div>
+					
+				</div>
+				<div class="vapours"></div>
+			</div>
+			
+			<div class="dropper dropperNaoh ">
+				<div class="dropTop"></div>
+				<div class="dropperTip ">
+					<div class="dropperLiquid"></div>
+				</div>
+			</div>
+			<div class="dropper dropperLimewater">
+				<div class="dropTop"></div>
+				<div class="dropperTip ">
+					<div class="dropperLiquid"></div>
+				</div>
+			</div>
+	
+			<div class="instrText1">Click on the dropper of the reagent bottle to test for the anion</div>
+			<div class="instrText2">Click on the dropper to release a few drops of the reagent into the test tube</div>
+			<div class="instrText3">Click on limewater.</div>
+			<div class="instrText4">Click on the red litmus paper.</div>
+			<div class="testCompleted">Test Completed.</div>
+			<div class="goToHome">Test Completed! Click on &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; to test another Compound.</div>
+			<div id="clsHomeBtnPg" class="clshome" title="home" onclick="homeClick();"><span class="clsHomeBtnTextPg">Home</span></div>
+			<div class="compoundName">CO<sub>3</sub><sup>2-</sup></div>
+			<div class="observationTable">
+			<div class="incorrMsg">The correct anion is carbonate (CO<sub>3</sub><sup>2-</sup>).</div>
+			<div class="corrMsg">Well Done!</div>
+			<div class="firstAttemptMade">Try again. You may want to refer to your QA notes.</div>
+			<div class="dropDownBlocker"></div>
+			<div class="solutionPatch">
+				<div class="solText">The anion is</div>
+				<div class="dropDownList">
+						<div class="clsClickSelect">
+							<span class="clsClick">Select</span>
+							<div class="arrow-down">&#9660;</div>
+						</div>
+						<div class="clsSelectOptions">
+							<span class="clsOptions" style='cursor:pointer' value="-1">Select</span>
+							<span class="clsOptions" value="1">bromide (Br&#8315;)</span>
+							<span class="clsOptions" value="2">carbonate (CO<sub>3</sub><sup>2-</sup>)</span>
+							<span class="clsOptions" value="3">chloride (C<i class="timesNewRoman">l</i>&#8315;)</span>
+							<span class="clsOptions" value="4">iodide (<a class="timesNewRoman">I</a>&#8315;)</span>
+							<span class="clsOptions" value="5">nitrite (NO<sub>2</sub><sup>-</sup>)</span>
+							<span class="clsOptions" value="6">nitrate (NO<sub>3</sub><sup>-</sup>)</span>
+							<span class="clsOptions" value="7">sulfite (SO<sub>3</sub><sup>2-</sup>)</span>
+							<span class="clsOptions" value="8">sulfate (SO<sub>4</sub><sup>2-</sup>)</span>
+						</div>
+				</div>
+				<div class="submitBtn"><span class="submitText">Submit</span></div>
+				<div class="tryAgainBtn"><span class="tryAgainText">Try Again</span></div>
+			</div>
+			<table class="clsCationTable" style="width:35%">
+				<tr>
+					<th class="firstRow">Test</th>
+					<th class="firstRow">Observation</th>
+				</tr>
+				<tr class="row1">
+					<td>Add dilute acid.</td>
+					<td>Effervescence observed.</td>
+				</tr>
+				<tr class="row2">
+					<td>Test gas evolved with limewater.</td>
+					<td>Gas formed white ppt with limewater.</td>
+				</tr>
+			</table>
+		
+			<div class="clsClickLimwaters">
+				
+					<div class="limwaterBubCons">
+					</div>
+				
+			</div>
+			<div class="clsflame"></div>
+			<div class="imgCO3_solu">
+				<div class="imgCO3_bubble">
+				</div>
+			</div>
+			<div class="clsLitmusTextPatch"><span class="clsLitmusText">damp red litmus paper</span></div>
+			<div class="clsLitmusPaperMove "></div>
+			<div class="clsLitmusBlue"></div>
+			<!-- <div class="clsTube_Holder"></div> -->
+			<div class="imgLimeWater_CO3">
+				<div class="imgLimeWater_CO3_bubbleS1"></div>
+				
+				<div class="imgLimeWaterBubbbleS">
+				</div>
+			</div>
+			<div class="imgLimeWater_CO3_bubbleS1_WhitePPt">
+				<div class="imgLimeWater_CO3_bubbleS1"></div>
+				
+				<div class="imgLimeWaterBubbbleS">
+				</div>
+			</div>
+			
+		<!-- 	<div class="clsHolder"></div>
+		<div class="limeWaterText"></div>  -->
+		<div class="dilAcitTubetext"></div> 
+		<div class="whitePPTtext"></div> 
+			
+			</div>
+		</div>
+	</body>
+</html>

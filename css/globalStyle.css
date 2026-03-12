@@ -1,0 +1,1233 @@
+.ui-progressbar { height:0.5em; text-align: left; overflow: hidden;}
+.ui-progressbar .ui-progressbar-value {height:100%; }
+.ui-progressbar .ui-progressbar-value { /*background-image: url(../media/images/pbar-ani.gif);*/ }
+.ui-slider-handle {
+	/* cursor: pointer; */
+	/* background: url("../media/images/btn_slider.png") no-repeat;
+	background-size: 100% 100%; */
+}
+img,a
+{
+	/*border:none !important;
+	outline:0 !important;*/
+}
+.ui-slider-range
+{
+	border-radius: 0px;
+}
+.ui-slider-handle
+{
+	/* background: url("../media/images/btn_slider.png") no-repeat;
+	background-size: 100% 100%;
+	width: 100%;
+	height: 100%;
+	
+	width: 10.62% !important;
+	height: 1028.7% !important;*/
+}
+
+
+
+
+#id_sliderContainer {
+	position: absolute;
+    width: 20.65%;
+    left: 31.6%;
+    top: 11.3%;
+    height: 89%;
+}
+
+#slider{
+	width: 100%;
+	height: 4%;
+	position: absolute;
+	top: 49.4%;
+	left: 0.1%;
+}
+.ui-widget-content
+{
+border:none;
+}
+#sliderBg
+{
+background: url("../media/images/slider_line.png") no-repeat;
+background-size:100% 100%;
+width: 100%;
+heigth: 10%;
+}
+#progressbar {
+	margin-top: 2%;
+	width: 100%;
+	height: 80%;
+	position:relative;
+	font-weight:bold;
+	display:block;
+}
+#logoContainer {
+	/*background: url("../media/images/logo.png") no-repeat;*/
+	width:100%;
+	height:78%;
+}
+#headerbuttons {
+	width: 100%;
+	height: 56%;
+	position: relative;	
+	display: block;
+}
+#footerbuttons {	
+	width: 100%;
+	height: 100%;
+	float: left;
+	top: 0%;
+	position: absolute;
+}
+#gray_line_footer{
+	/*width: 100%;
+    height: 4.6%;
+    float: left;
+	top: 0.38%;
+    position: absolute;
+    background-color: #e6e7e8;
+	z-index: 11;*/
+}
+
+.clsAfterAssessDisable{	opacity:0.5;}
+.clsAfterAssess{opacity:1;}
+
+#courseTitle {
+	clear:both;
+	float:left;
+	font-family:HelvaticaCnsdNormal;
+	font-weight:bold;
+	padding-top: 3.2%;
+	padding-left: 19%;
+	display: none;
+	font-weight:bold;
+	font-size:120%;
+	color: #DE92B9;
+}
+#logo {
+	padding-top:2.7%;
+	margin-right:3.2%;
+	float:right;
+	display: block;
+}
+#id_titles {
+    position: relative;
+	width: 100%;
+	height: 42%;
+}
+
+#transcriptExitBtn {
+	background: url("../media/images/player/exit_btn_normal.jpg") no-repeat;
+	width: 3.9%;
+	height: 17%;
+	margin-left: 95%;
+	margin-top: 0.5%;
+	cursor: pointer;
+	background-size: 100% 100%;
+	position: relative;
+	float: left;
+}
+
+#clsMnuBtnDisable {
+    position: absolute;
+    width: 1.42%;
+    height: 33.01%;
+    left: 0.5%;
+    top: 11%;
+    //background: url("../media/images/player/common/ExMedicaSprite.png") no-repeat;
+    //background-position: -90px -90px;
+	background: url("../media/images/player/common/MenuDisabled.png") no-repeat;
+    background-size: 100% 100%;
+	
+}
+#clsMnuBtn {
+    position: absolute;
+    width: 1.42%;
+    height: 33.01%;
+    left: 2.6%;
+    top: 39%;
+	//background: url("../media/images/player/common/ExMedicaSprite.png") no-repeat;
+   // background-position: -117px -0px;
+	background: url("../media/images/player/common/MenuNormal.png") no-repeat;
+    background-size: 100% 100%;
+}
+.no-touch #clsMnuBtn:hover:not(.clsMnuBtnDis) {
+	background: url("../media/images/player/common/MenuOver.png") no-repeat;
+    //background-position: -117px -20px;
+	background-size: 100% 100%;
+	cursor: pointer;
+}
+.activMenu{
+   /* border-bottom: 4px solid #0090dd;*/
+}
+.deactivMenu{
+/*border-bottom: 0px solid #0090dd;*/
+}
+#clsGlosBtn {
+	position: absolute;
+    width: 1.57%;
+    height: 17.1%;
+    cursor: pointer;
+    top: 32.2%;
+    left: 86%;
+	//background: url("../media/images/player/common/ExMedicaSprite.png") no-repeat;
+    //background-position: -48px -44px;
+	background: url("../media/images/player/common/Resources_Normal.png") no-repeat;
+    background-size: 100% 100%;
+}
+
+.no-touch #clsGlosBtn:hover:not(.clsGlosDisabled) {
+	//background: url("../media/images/player/common/ExMedicaSprite.png") no-repeat;
+    //background-position: -22px -90px;
+	background: url("../media/images/player/common/Resources_Over.png") no-repeat;
+    background-size: 100% 100%;
+}
+.clsGlosDisabled {
+	//background: url("../media/images/player/common/ExMedicaSprite.png") no-repeat;
+    //background-position: -22px -90px;
+	background: url("../media/images/player/common/Resources_Disabled.png") no-repeat;
+    background-size: 100% 100%;
+}
+#clsRefBtn{
+    position: absolute;
+    cursor: pointer;
+    width: 5.817%;
+    height: 82.13%;
+    left: 7.6%;
+    top: 11%;
+    background: url("../media/images/player/common/Resources_Normal.png") no-repeat;
+    background-size: 100% 100%;
+}
+.no-touch #clsRefBtn:hover:not(.clsRefDis) {
+	background: url("../media/images/player/common/Resources_Over.png") no-repeat;
+	background-size:100% 100%;
+	cursor: pointer;
+}
+.clsRefDis{
+    cursor: default !important;
+	opacity: 0.5;
+}
+#clsHelpBtn {
+	position: absolute;
+    width: 0.94%;
+    height: 17.94%;
+    cursor: pointer;
+    top: 31.4%;
+    left: 91.8%;
+   // background: url("../media/images/player/common/ExMedicaSprite.png") no-repeat;
+   // background-position: -125px -40px;
+	background: url("../media/images/player/common/Help_Normal.png") no-repeat;
+    background-size: 100% 100%;
+}
+
+.no-touch #clsHelpBtn:hover {
+	// background: url("../media/images/player/common/ExMedicaSprite.png") no-repeat;
+   // background-position: -156px -19px;
+	background: url("../media/images/player/common/Help_Over.png") no-repeat;
+    background-size: 100% 100%;
+	
+}
+
+#clsExitBtn {
+	position: absolute;
+	width: 6.875%;
+    height: 34.055%;
+    cursor: pointer;
+    top: 12%;
+    left: 92.7%;
+	background: url("../media/images/player/btn.png") no-repeat;
+    background-size: 100% 100%;
+}
+.clsExitBtnText{
+	position: absolute;
+    color: #ffffff;
+    width: 100%;
+    top: 16%;
+    vertical-align: middle;
+    font-size: 125%;
+    text-align: center;
+}
+.no-touch #clsExitBtn:hover .clsExitBtnText {
+	/*background: url("../media/images/player/Stud_Lab_close_ovr.png") no-repeat;
+    background-size: 100% 100%;*/
+	color: #ffed0f;
+	
+}
+
+#clsHomeBtn {
+	position: absolute;
+	width: 6.875%;
+    height: 34.055%;
+    cursor: pointer;
+    top: 12%;
+    left: 85.2%;
+	background: url("../media/images/player/btn.png") no-repeat;
+    background-size: 100% 100%;
+}
+.clsHomeBtnText{
+	position: absolute;
+    color: #ffffff;
+    width: 100%;
+    top: 16%;
+    vertical-align: middle;
+    font-size: 125%;
+    text-align: center;
+}
+.no-touch #clsHomeBtn:hover .clsHomeBtnText{
+	color: #ffed0f;
+}
+
+#clsHomeBtnPg {
+	position: absolute;
+    width: 6.875%;
+    height: 5.279%;
+    cursor: pointer;
+    top: 91.3%;
+    left: 45.9%;
+	background: url("../media/images/player/btn.png") no-repeat;
+    background-size: 100% 100%;
+}
+.clsHomeBtnTextPg{
+	position: absolute;
+    color: #ffffff;
+    width: 100%;
+    top: 16%;
+    vertical-align: middle;
+    font-size: 125%;
+    text-align: center;
+}
+.no-touch #clsHomeBtnPg:hover .clsHomeBtnTextPg{
+	color: #ffed0f;
+}
+
+.clsAudioDis{
+    cursor: default !important;
+	opacity: 0.5;
+}
+
+#clsAudioOnBtn {
+    position: absolute;
+	width: 3.907%;
+    height: 44.806%;
+    cursor: pointer;
+    top: 16%;
+    left: 85%;
+	background: url("../media/images/player/common/Audio_On_Normal.png") no-repeat;
+    background-size: 100% 100%;	
+	display: none;
+	
+}
+.no-touch #clsAudioOnBtn:hover:not(.clsAudioDis) {
+	background: url("../media/images/player/common/Audio_On_Over.png") no-repeat;
+    background-size: 100% 100%;	
+	pointer:default;
+}
+
+
+#clsAudioOffBtn {
+    position: absolute;
+    width: 3.907%;
+    height: 44.806%;
+    cursor: pointer;
+    top: 16%;
+    left: 85%;
+	background: url("../media/images/player/common/Audio_Off_Normal.png") no-repeat;
+    background-size: 100% 100%;	
+	display: none;
+	
+}
+.no-touch #clsAudioOffBtn:hover:not(.clsAudioDis) {
+	background: url("../media/images/player/common/Audio_Off_Over.png") no-repeat;
+    background-size: 100% 100%;	
+	
+	pointer:default;
+}
+.clsAudiobtndiable{
+	background: url("../media/images/player/common/Audio_Off_Disabled.png") no-repeat;
+    background-size: 100% 100%;	
+	pointer:default;
+}
+
+#transcriptBtn {
+    position: absolute;
+	cursor: pointer;
+    width: 1.73%;
+    height: 38.2%;
+    left: 27.78%;
+    top: 38.8%;
+}
+ 
+.clsTransOffBtn{
+	//background: url("../media/images/player/common/ExMedicaSprite.png") no-repeat;
+   // background-position: -93px -23px;
+	background: url("../media/images/player/common/Transcript_OffNormal.png") no-repeat;
+    background-size: 100% 100%;	
+	cursor: pointer;
+}
+
+.no-touch .clsTransOffBtn:hover:not(.clsTransBtnDisable){
+	//background: url("../media/images/player/common/ExMedicaSprite.png") no-repeat;
+    //background-position: -0px -44px;
+	background: url("../media/images/player/common/Transcript_OffOver.png") no-repeat;
+    background-size: 100% 100%;	
+	cursor: pointer;
+}
+.clsTransOnBtn{ 
+	//background: url("../media/images/player/common/ExMedicaSprite.png") no-repeat;
+   // background-position: -24px -44px;
+	background: url("../media/images/player/common/TranscriptNormal.png") no-repeat;
+    background-size: 100% 100%;	
+	cursor: pointer;
+}
+.no-touch .clsTransOnBtn:hover:not(.clsTransBtnDisable){
+	//background: url("../media/images/player/common/ExMedicaSprite.png") no-repeat;
+    //background-position: -24px -67px;
+	background: url("../media/images/player/common/TranscriptOver.png") no-repeat;
+    background-size: 100% 100%;	
+	cursor: pointer;
+}
+.clsTransBtnDisable{
+	opacity: 0.5;
+	cursor: default !important;
+}
+#transcriptbar{
+	background-color: #005B8A;
+	left: 6%;
+	overflow: auto;
+	width: 35%;
+	z-index: 9999;
+	position: relative;
+	height: 55.5%;
+}
+
+#id_transcriptBox {
+    position: absolute;
+    background: none;
+    font-family: MyriadProLight;
+    font-size: 91%;
+    color: #363636;
+    width: 26.4%;
+    top: 0%;
+    left: 14.3%;
+    height: 15.34%;
+    z-index: 505;
+	/*position: absolute;
+	width: 337px;
+	height: auto;
+	top: 77.1%;
+	left: 1.9%;
+	z-index: 505;
+	background: none;*/
+}
+
+#transcripttext{
+    position: relative;
+	width: 85.7%;
+	height: 82.8%;
+	margin-right: auto;
+	margin-left: 3.4%;
+	top: 8.7%;
+	left: 2.2%;
+}
+/* Next Button */
+/***********************************/
+#clsNxtBtn {
+	position: absolute;
+	width: 0.87%;
+    height: 40%;
+	top: 35.8%;
+    right: 2.5%;
+}
+.clsEnaNxtBtn {
+	//background: url("../media/images/player/common/ExMedicaSprite.png") no-repeat;
+   // background-position: -138px -62px;
+	background: url("../media/images/player/common/NextNormal.png") no-repeat;
+    background-size: 100% 100%;	
+	
+	cursor:pointer;   
+}
+.no-touch .clsEnaNxtBtn:hover {
+	//background: url("../media/images/player/common/ExMedicaSprite.png") no-repeat;
+   // background-position: -165px -41px;
+	background: url("../media/images/player/common/NextOver.png") no-repeat;
+    background-size: 100% 100%;	
+	cursor:pointer;
+}
+.clsDisNxtBtn {
+	//background: url("../media/images/player/common/ExMedicaSprite.png") no-repeat;
+   // background-position: -152px -41px;
+	background: url("../media/images/player/common/NextDisabled.png") no-repeat;
+    background-size: 100% 100%;	
+	opacity: 0.5;
+	cursor: default;	
+}
+
+.clsGlowNxtBtn {
+	background: url("../media/images/player/common/next_blink.gif") no-repeat;
+	background-size:100% 100%;
+	width: 11px;
+    height: 22px;
+    cursor: pointer;
+    position: absolute;
+    top: 16%;
+    text-align: center;
+    z-index: 501;
+    right: 2.5%;
+	text-align:center;
+}
+
+.no-touch .clsGlowNxtBtn:hover {
+	/*background: url("../media/images/player/common/next_btn_down.png") no-repeat;
+	background-size:100% 100%;	*/
+	z-index: 502;
+}
+
+.clsBlinkNxtBtn
+{
+	/*background: url("../media/images/player/common/next_btn_blink.gif") no-repeat;
+	background-size:100% 100%;
+	background: url("../media/images/player/common/next_btn_down.png") no-repeat;
+	background-size:100% 100%;*/
+	position: absolute;
+	cursor: pointer;
+	width: 1.8%;
+	height: 3.7%;
+	right: 0.1%;
+	top: 48.4%;
+}
+
+/***********************************/
+
+/* Back Button */
+/***********************************/
+.clsRevBtnDisable {
+	
+	/*background: url("../media/images/player/Backword.png") no-repeat;
+	background-size: 100% 100%;*/
+	width: 2.7%;
+	height: 4.4%;
+	z-index:0;
+	position: absolute;
+	cursor: default;
+	top: 94%;
+	left: 57.8%;
+	opacity:0.5;
+	/*z-index:1;*/
+}
+
+#clsBackBtn{
+	position: absolute;
+    width: 0.87%;
+    height: 40%;
+    top: 35.8%;
+    right: 14%;
+}
+
+.clsDisBackBtn {
+	//background: url("../media/images/player/common/ExMedicaSprite.png") no-repeat;
+    //background-position: -110px -68px;  
+	background: url("../media/images/player/common/BackDisabled.png") no-repeat;
+    background-size: 100% 100%;	
+	opacity:0.5;
+	cursor: default;	
+}
+.clsEnaBackBtn {
+    position: relative;
+   width: 0.87%;
+    height: 40%;
+	margin:0 auto;
+	cursor: pointer;
+	//background: url("../media/images/player/common/ExMedicaSprite.png") no-repeat;
+    //background-position: -139px -38px; 	
+	background: url("../media/images/player/common/BackNormal.png") no-repeat;
+    background-size: 100% 100%;	
+}
+.no-touch .clsEnaBackBtn:hover {
+	//background: url("../media/images/player/common/ExMedicaSprite.png") no-repeat;
+   // background-position: -125px -62px; 
+	background: url("../media/images/player/common/BackOver.png") no-repeat;
+    background-size: 100% 100%;	
+	cursor: pointer;
+}
+
+#clsReplay{
+    background-size: 100% 100%;	    
+	position: absolute;
+	cursor: pointer;
+	width: 1.5%;
+    height: 40%;
+	left: 60.1%;
+    top: 36.7%;
+}
+
+.no-touch #clsReplay:hover:not(.clsReplayDis) {
+	//background: url("../media/images/player/common/ExMedicaSprite.png") no-repeat;
+   // background-position: -69px -68px;  
+	background: url("../media/images/player/common/Refresh_Over.png") no-repeat;
+    background-size: 100% 100%;		
+    cursor: pointer;
+}
+
+.clsReplayDis{
+	cursor: default !important;
+	opacity:0.5;
+}
+
+/*.no-touch .enableReplay:hover{
+	background: url("../media/images/player/common/replay_over.png") no-repeat;
+    background-size: 100% 100%;
+    cursor: pointer;
+}*/
+
+#clsPageNumber {
+	position: absolute;
+    width: 9.858%;
+    height: 49.62%;
+    left: 86.3%;
+    top: 36.7%;
+    word-spacing: 0.15em;
+}
+@media screen and (max-height: 450px) and (orientation:landscape)
+{
+   #clsPageNumber 
+   {
+     top: 43.7%;
+   }
+}
+@media screen and (max-height: 650px) and (orientation:landscape)
+{
+   #clsPageNumber 
+   {
+     top: 40.7%;
+   }
+}
+.seperater
+{
+	background: url("../media/images/player/divider_line.png") no-repeat;
+	background-size:100% 100%;
+	float: left;
+	width: 0.2%;
+	height: 75%;
+	margin-left: 1.5%;	
+}
+
+#seperater1
+{
+	width: 100%;
+	height: 5%;
+	position: relative;
+	float: left;
+}
+
+#seperater2
+{
+	width: 100%;
+	height: 26%;
+}
+
+#seperater3
+{
+	float: right;
+	margin-top: 0.2%;
+	margin-right: 0.5%;
+	height: 81%;
+}
+
+#seperater4
+{
+	position: relative;
+	background: url("../media/images/player/Arrow.png") no-repeat;
+	background-size: 100% 100%;
+    width: 12.858%;
+    height: 49.62%;
+    left: 87%;
+    top: 29%;
+}
+
+#clsPageNoDisplay {
+	height: auto;
+	text-align: center;
+	font-family: HelvaticaCnsdNormal;
+	font-size: 102.5%;
+	color: #d6d6d6;
+}
+
+
+#jp_container_1{
+	width:3%;
+	height:80%;	
+	position:relative;
+	float:left;
+	margin-right:1%;
+	margin-left:1.5%;
+}
+.clsPreloader{
+	position: absolute;
+	top: 0%;
+	left: 0%;
+	/* background:rgba(255,255,255,0.2); */
+	background:rgba(255,255,255,1);
+	width:100%;
+	height:100%;
+	z-index:999;
+	display:block;
+}
+.clsPagePreloader{
+	background: rgba(255,255,255,0) none repeat scroll 0 0;
+    height: 100%;
+    position: relative;
+    width: 100%;
+}
+.loadingText{
+	text-align: center;
+	top: 42%;
+	position: relative;
+	font-family:HelvaticaCnsdNormal;
+	font-size: 130%;
+	display:none;
+	opacity:0;
+}
+.clsPreloaderImg{
+	
+	/*position: relative;
+    z-index: 1000;
+    display: block;
+    top: 50%;
+    margin: 0 auto;
+    margin-top: -32px;*/
+	position: relative;
+	background: url(../media/images/player/loading.gif) no-repeat;
+    background-size: 100% 100%;
+    height: 8.38%;
+    width: 4.8%;
+    z-index: 1000;
+    display: block;
+    top: 50%;
+    margin: 0 auto;    
+    left: 0%;
+    right: 0%;
+}
+
+#clsMediaCntrl{
+	clear:both;
+	position:relative;
+	float:right;
+	font-weight:bold;
+	padding:2px;
+	margin-right:3%;
+	border:solid #F00 1px;
+}
+
+#clsPlayPauseBtn {
+	position: absolute;
+	cursor: pointer;
+	width: 1.42%;
+    height: 36.4%;
+	left: 55.35%;
+    top: 39.9%;
+}
+
+.clsPlayDisable{
+	//background: url("../media/images/player/common/ExMedicaSprite.png") no-repeat;
+    //background-position: -48px -89px;
+	background: url("../media/images/player/common/Play_Disabled.png") no-repeat;
+    background-size: 100% 100%;
+	cursor:default;
+	opacity:0.5;
+}
+.clsPlay{
+	//background: url("../media/images/player/common/ExMedicaSprite.png") no-repeat;
+    //background-position: -91px -46px;  
+	background: url("../media/images/player/common/Play_Normal.png") no-repeat;
+    background-size: 100% 100%;   	
+    cursor: pointer;	
+}
+
+.no-touch .clsPlay:hover{
+	//background: url("../media/images/player/common/ExMedicaSprite.png") no-repeat;
+    //background-position: -90px -68px;   
+	background: url("../media/images/player/common/Play_Over.png") no-repeat;
+    background-size: 100% 100%;	
+}
+.clsPause{
+	background: url("../media/images/player/common/PauseNormal.png") no-repeat;
+	background-size: 100% 100%;
+	width: 0.95% !important;
+    height: 32.7% !important;
+	cursor:pointer;
+}
+.clsPauseDisable{
+	//background: url("../media/images/player/common/ExMedicaSprite.png") no-repeat;
+   // background-position: -91px -46px; 
+	background: url("../media/images/player/common/PauseDisabled.png") no-repeat;
+	background-size: 100% 100%;
+	width: 0.95%;
+    height: 32.7%;
+	cursor:default;
+	opacity:0.5;
+}
+
+.no-touch .clsPause:hover{
+	background: url("../media/images/player/common/PauseOver.png") no-repeat;
+	background-size: 100% 100%;
+	width: 0.95%;
+    height: 32.7%;
+}
+
+/* 
+
+#bgPopup - this is referring to the element that will cover the whole page  
+behind the popup and above the rest of the page. 
+NOTE: if you are using z-index on the same level in the DOM -  
+    #bgPopup z-index needs to have the second highest value (behind #Popup) 
+*/  
+.bgPopup{
+	
+    display:none;   
+    position:fixed;    
+    _position:absolute; /* hack for internet explorer 6*/    
+    height:100%;    
+    width:100%;    
+    top:0;    
+    left:0;    
+	background: rgba(98, 90, 90, 0.78) none repeat;  
+    z-index:999;    
+} 
+
+/* 
+
+#menuPopup - this is referring to the element that will cover the whole page  
+behind the popup and above the rest of the page. 
+NOTE: if you are using z-index on the same level in the DOM -  
+    #bgPopup z-index needs to have the second highest value (behind #Popup) 
+*/  
+
+.menuCover{
+    display:none;   
+   	position:absolute; /* hack for internet explorer 6*/    
+    background-color: rgba(14, 13, 13, 0.6);
+   	top: 0%;
+   	height: 100%;    
+    width:100%; 
+    z-index:1000; 
+}
+.transparentContainer{
+	display: none;
+	position: absolute;
+	height: 100%;
+	width: 100%;
+	z-index: 900; 
+	background-color:#00FFFF;
+	/*border: 1px solid blue;*/
+}    
+  
+/* 
+#Menu Popup - The popup container 
+NOTE: if you are using z-index on the same level in the DOM -  
+    #Popup z-index needs to have the highest value. 
+*/  
+.MenuPopup{    
+    display:block;    
+    position:relative;    
+    /*background:#FFFFFF; */
+    z-index: 500;
+   	width: 100%; 
+   	height: 100%;
+    float: left;
+	-webkit-overflow-scrolling: touch;
+	-webkit-touch-callout: none;
+	background: url(../media/images/player/menu/Menu_bg.png) no-repeat;
+	background-size:100% 100%;
+} 
+
+/* 
+
+#bgPopup - this is referring to the element that will cover the whole page  
+behind the popup and above the rest of the page. 
+NOTE: if you are using z-index on the same level in the DOM -  
+    #bgPopup z-index needs to have the second highest value (behind #Popup) 
+*/  
+.bgHelpPopup{
+    display:none;   
+    position:relative;    
+    height:100%;    
+    width:100%;    
+    top:0;    
+    left:0;    
+    background:#FFFFFF;     
+    z-index:999;   
+    border:1px solid red; 
+} 
+  
+.ExitPopup{
+	/*background: url("../media/images/player/CE_HTML5POC_GUI_Exit.png") no-repeat;
+	background-size: 100% 100%;*/
+	display:block;    
+    position:relative;  
+    z-index:9999;    
+    width:100%;
+    height:100%;   
+   } 
+.HelpPopup{
+    position: absolute;
+    margin-top: 0px;
+    margin-left: 0px;
+    width: 100%;
+    height: 100%;
+    background: none repeat rgba(98, 90, 90, 0.78);
+    z-index: 9999;
+   }    
+.ui-tooltip {
+	padding: 3px;
+	position: absolute;
+	z-index: 9999;
+	max-width: 300px;
+    background: #4B4B4B;
+    color: white;
+    font: bold 11px HelvaticaCnsdNormal, Helvetica, sans-serif;
+    box-shadow: none;
+    -webkit-box-shadow: none;
+    border-radius:0 0 0 0;
+    border:none;
+  }  
+.nextInst {
+    position: absolute;
+	left: 80.2%;
+	top: 86.8%;    
+	color:#ffffff;
+	padding-left:0.6%;
+	padding-right:0.6%;
+	padding-top:0.3%;
+	padding-bottom:0.3%;
+	font:85% HelvaticaCnsdNormal, Verdana;
+    background-color: #6E6E6E;
+    display: none;
+}
+.nextInst .notch {
+    position: absolute;
+    bottom: -48%;
+    right: 20%;
+    margin: 0;
+    border-bottom: 0;
+    border-left: 8px solid transparent;
+    border-right: 8px solid transparent;
+    border-top: 10px solid #6E6E6E;
+    padding: 0;
+    width: 0;
+    height: 0;
+} 
+#dummyBtn{
+	width: 100%; 
+	height: 100%;
+	position:absolute;
+	z-index:1111; 
+}
+#dummyBtnBk{
+	width: 100%; 
+	height: 100%;
+	position:absolute;
+	background-color:#333333;
+	filter: alpha(opacity=70);  
+    -moz-opacity: 0.7;  
+    -khtml-opacity: 0.7;  
+	-webkit-opacity: 0.7;
+    opacity: 0.7; 
+}
+ 
+.clsMnuHelpGap {
+	float: left;
+	width: 2%;
+}
+
+.clsBackNextGap {
+	width: 0.8%;
+	position: relative;
+	float: right;
+	cursor: default;
+}
+
+#logo {
+	height: 25%;
+}
+
+/* Tab Landscape Orientation */
+@media (max-device-width: 1280px) and (orientation: landscape)  {
+	/*#footerbuttons {
+		width: 100%;
+		height: 75%;
+		margin-top: 1.1%;
+	}
+	#logo {
+		height: 8%;
+	}*/
+}
+
+/* Tab Portrait Orientation */
+@media (max-device-width: 800px) and (orientation: portrait)   {
+	/*#footerbuttons {
+		width: 100%;
+		height: 75%;
+		margin-top: 3.5%;
+	}
+	#logo {
+		height: 70%;
+	}*/
+}
+
+@media only screen 
+and (min-device-width : 768px) 
+and (max-device-width : 1024px) 
+and (orientation : portrait) 
+and (-webkit-min-device-pixel-ratio: 1) {	
+}
+
+@media only screen 
+and (min-device-width : 768px) 
+and (max-device-width : 1024px) 
+and (orientation : landscape) 
+and (-webkit-min-device-pixel-ratio: 1) {	
+
+}
+
+/*iPad*/
+@media only screen 
+and (min-device-width : 768px) 
+and (max-device-width : 1024px) 
+and (orientation : portrait) 
+and (-webkit-min-device-pixel-ratio: 2) {
+	#clsAudioOnBtn, #clsAudioOffBtn {
+		display: none;
+		/*visibility: hidden;*/
+	}	
+}
+
+@media only screen 
+and (min-device-width : 768px) 
+and (max-device-width : 1024px) 
+and (orientation : landscape) 
+and (-webkit-min-device-pixel-ratio: 2) {
+	#clsAudioOnBtn, #clsAudioOffBtn {
+		display: none;
+		/*visibility: hidden;*/
+	}	
+}
+
+.progressToolTip{
+   position: absolute;
+	font-family:HelvaticaCnsdNormal;
+	font-size: 85%;
+	width: 9.2%;
+	height: 3%;
+	top: 67%;
+	left: 61.3%;
+	display: block;
+}
+
+.no-touch .progressToolTip:hover:after{
+   /*  background: #333;
+    background: rgba(0,0,0,.8);
+    border-radius: 5px;
+    bottom: 20px;
+    color: #fff;
+    content: attr(data);
+    padding: 5% 5%;
+    position: absolute;
+    z-index: 98;
+    width: 101%;
+    text-align: center; */
+}
+
+.no-touch .progressToolTip:hover:before{
+    /*border: solid;
+    border-color: #333 transparent;
+    border-width: 6px 6px 0 6px;
+    bottom: 10px;
+    content: "";
+    left: 50%;
+    position: absolute;
+    z-index: 99;*/
+}
+
+.player-container{	
+	position:fixed;
+	background: #FFFFFF;
+	background-size: 100% 100%;
+	height: 100%;
+	max-height: 720px;
+	width:100%;
+	//min-width:720px;
+	margin-bottom: 1px;
+	max-width: 1280px;
+}
+
+*
+{
+-webkit-user-select: none;  /* Chrome all / Safari all */
+  -moz-user-select: none;     /* Firefox all */
+  -ms-user-select: none;      /* IE 10+ */
+
+  /* No support for these yet, use at own risk */
+  -o-user-select: none;
+  user-select: none; 
+ -webkit-tap-highlight-color: rgba(0,0,0,0);
+ -webkit-tap-highlight-color: transparent; /* For some Androids */
+	
+ }
+ 
+ 
+ .clsFont25px  
+{
+	font-size: 155.8% !important ; 
+	cursor:default;
+	font-family:HelvaticaCnsdNormal;
+	color:#252525;
+}
+ 
+.clsFont23px  
+{
+	font-size: 143.8% !important ; 
+	cursor:default;
+	font-family:HelvaticaCnsdNormal;
+	color:#252525;
+}
+
+ .clsFont21px  
+{
+	font-size: 131.2% !important ; 
+	cursor:default;
+	font-family:HelvaticaCnsdNormal;
+	color:#252525;
+}
+ 
+ .clsFont19px  
+{
+	font-size: 118.8% !important ; 
+	cursor:default;
+	font-family:HelvaticaCnsdNormal;
+	color:#252525;
+}
+
+ .clsFont17px  
+{
+	font-size: 106.2% !important ; 
+	cursor:default;
+	font-family:HelvaticaCnsdNormal;
+	color:#252525;
+}
+
+.clsFont15px   
+{
+	font-size: 93.8% !important;  
+	cursor:default;
+	font-family:HelvaticaCnsdNormal;
+	color:#252525;
+}
+ 
+.clsPageLevelTitle
+{
+	position: absolute;
+	top: 3.6%;
+	left: 2.5%;
+	font-size: 172%;
+	color:#990099;
+}
+  #id_sliderContainer a{
+	 border-top-style:none !important;
+	 border:0px !important;
+	 outline:0 !important;
+ }
+
+ 
+/*.clsBulletPopup ul
+{
+	color:#db2805;
+	list-style: none;
+}
+
+.bullet1
+{
+	 list-style-type: none;
+	 text-indent: 1.9%;
+	 color: #000000;
+	 
+}
+.bullet1 div{
+vertical-align: middle;
+}
+
+.Nobullet1
+{
+	list-style-type: none;
+	text-indent: 6.5%;
+	margin-top: -2.3%;
+}
+
+.bullet1 :before {
+    content: '▪ ';
+	color: orange;
+	font-size:200%;
+	margin-left: 0%;
+	margin-top: 10px;
+	vertical-align: -4px;
+}
+.bullet2
+{
+	list-style-type: none;
+	text-indent: 6.6%;
+	 color: #000000;
+	 margin-top: 2.5%;
+}
+
+.bullet2 :before {
+   content: '•  ';
+	color: orange;
+	font-size:120%;
+	margin-top: -0.2%;
+	margin-left: -0.6%;
+	vertical-align: -1px;
+}
+.Nobullet2
+{
+	   list-style-type: none;
+	  text-indent: 8.2%;
+	  margin-top: -0.2%;
+}*/
+.helpHighlight
+{
+	background: url('../pages/images/Global/CO1_P01_05.png') no-repeat;
+	background-size: 100% 100%;
+	width: 2.486%;
+    height: 4.697%;
+    position: absolute;
+    left: 89.6%;
+    top: 10.5%;
+	opacity:0;
+	visibility:hidden;
+}
+#id_transcriptTitle {
+	
+    position: relative;
+    width: 100%;
+    height: 15.1%;
+    float: left;
+    background-size: 100% 100%;
+}
+#id_transcriptClose {
+	background-size: 100% 100%;
+	position: relative;
+	width: 5.2%;
+	height: 100%;
+	float: right;
+	cursor:	pointer;
+}
+#id_transcriptTextBG  {
+	position: relative;
+	background-size: 100% 100%;	
+    width: 100%;
+    height: 85%;
+    float: left;
+    
+	
+}

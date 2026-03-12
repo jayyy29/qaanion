@@ -1,0 +1,418 @@
+<!DOCTYPE HTML>
+<html>
+	<head>
+	<title>TextBullet1</title>
+		<script>
+		manifest = [
+					{src:'pages/images/cation/pach.png', id:'0'},
+					{src:'pages/images/cation/01_Stud_radio_btn_dwn.png', id:'1'},
+					{src:'pages/images/cation/01_Stud_radio_btn_nr.png', id:'2'},
+					{src:'pages/images/topic01/01_Stud_syll_info_date.png', id:'3'},
+					{src:'pages/images/topic01/01_Stud_div.png', id:'4'}
+					];
+					
+
+
+
+		</script>
+		
+	<style type="text/css">
+/*	.mockup{
+		background: url('pages/images/cation/mockups/KnownCompound/Known_Compound_Student Version_01.jpg') no-repeat;
+		background-size: 100% 100%;	
+		position:absolute;
+		width:100%;
+		height:100%;
+		left:0%;
+		top:0%;
+		opacity: 0.5;
+	}*/
+		body{
+			font-family:arial;
+		}
+		.CLSSTXT{
+			position: absolute;
+			top: 11%;
+			font-size: 208%;
+			color: #000;
+			left: 20%;
+		}
+		.cmpLevelText{
+			position: absolute;
+			font-size: 112.5%;
+			left: 31.5%;
+			top: 10.2%;
+			font-family: arial;
+		}
+		.clsPatch{
+			background: url(pages/images/cation/pach.png) no-repeat;
+			background-size: 100% 100%;
+			width: 55.079%;
+			height: 40.5%;
+			position: absolute;
+			left: 2.2%;
+			top: 39%;
+		}
+	
+		.mcqEnable{
+			background: url("pages/images/cation/01_Stud_radio_btn_dwn.png") no-repeat;
+			background-size: 100% 100%;
+			
+		}
+		.mcqComp, .mcqDisable{
+			width: 2em;
+			height: 2em;
+			position: absolute;
+			cursor:pointer;
+			
+		}
+		.mcqNormal{
+			background: url("pages/images/cation/01_Stud_radio_btn_nr.png") no-repeat;
+			background-size: 100% 100%;
+		}
+		.mcqSelect{
+			/*background: blue;
+			background: url("pages/images/Topic01/mcq_over.png") no-repeat;*/
+			background-size: 100% 100%;
+		}
+		.mcqDisable{
+			opacity: 0.3;
+			cursor: default;
+		}
+			
+		.pgCompundContaier{
+			position: absolute;
+			width: 95%;
+			left: 2.1%;
+			top: 39.5%;
+			height: 46.5%;
+		}
+		
+		.pgSyllabus,.pgInstruction{
+			background: url(pages/images/topic01/01_Stud_syll_info_date.png) no-repeat;
+			background-size: 100% 100%;
+			width: 31.79%;
+			height: 13.43%;
+			position: absolute;
+			left: -0.1%;
+		}
+		.pgSyllabus{
+			top:19%;
+		}
+		.pgDate{
+			/*background: url(pages/images/topic01/01_Stud_syll_info_date.png) no-repeat;*/
+			width: 15.99%;
+			height: 4.43%;
+			position: absolute;
+			left: 49.1%;
+			top:9.2%;
+		}
+		
+		.pgInstruction{
+			top: 47.6%;
+		}
+		.pgPanelDivider{
+			background: url(pages/images/topic01/01_Stud_div.png) no-repeat;
+			background-size: 100% 100%;
+			width: 2.11%;
+			height: 103.21%;
+			position: absolute;
+			left: 29.8%;
+			top: 0;
+			
+		}
+		.pgOst1{
+		    position: absolute;
+			width: 58%;
+			top: 18%;
+			left: 34.3%;
+			font-size: 125%;
+		}
+		.pgOst2{
+			position: absolute;
+			width: 50%;
+			color: #e50b0b;
+			left: 2.2%;
+			font-size: 100%;
+			top: 33.5%;
+			word-spacing: normal;
+			font-family: arial;
+		}
+		.pgStartBtn{
+		    background: grey;
+			width: 9.8%;
+			height: 5.2%;
+			position: relative;
+			top: 83%;
+			float: left;
+			border-radius: 0.5em;
+			text-align: center;
+			display: table;
+			left: 3.6%;
+			color: #FFFFFF;
+			z-index:1;
+			
+			/*background: grey;
+			position: absolute;
+			top: 80%;
+			left: 40%;*/
+		}
+		.pgSylTitle{
+		    position: absolute;
+			left: -3.8px;
+			width: 100%;
+			text-align: center;
+			top: 25.6%;
+			font-size: 112.5%;
+			color: #000000;
+			font-family: arial;
+		}
+		.pgSylText{
+			position: absolute;
+			top: 47%;
+			width: 98%;
+			text-align: center;
+			left: -1%;
+			font-size: 130%;
+		}
+		 .pgDateText{
+		    position: absolute;
+			top: 26.6%;
+			width: 98%;
+			text-align: center;
+			left: 62.4%;
+			font-size: 112.5%;
+			font-family: arial;
+		}
+		.pgInstructionText{    
+			position: absolute;
+			text-align: left;
+			top: 21.2%;
+			width: 95%;
+			left: 2.2%;
+			word-spacing: 0.16em;
+			font-family: arial;
+			font-size: 100%;
+			height: 10.6%;
+			overflow: auto;
+		}
+		.StartEnable{
+			background: #0D5971;
+			cursor:pointer;
+		}
+		.StartEnable:hover{
+			background: #c99119;
+		}
+		.welText{
+			position: absolute;
+			width: 100%;
+			top: 15.4%;
+			font-size: 112.5%;
+			font-weight: bold;
+			color: #000000;
+			font-family: arial;
+			text-align: center;
+		}
+		/*.clsLogo{
+			background: url("media/images/player/logo.jpg") no-repeat;
+			background-size: 100% 100%;
+			position: absolute;
+			left: 0%;
+			top: 0%;
+			width: 8.907%;
+			height: 15%;
+			display: block;
+		}*/
+		.startText{
+			height: 100%;
+			width: 100%;
+			display: table-cell;
+			vertical-align: middle;
+			font-size: 125%;
+			font-weight: bold;
+		}
+		
+		.knownCompoundText, .unkCompundText{
+			margin-left:2.4em;
+			float: left;
+			width: 12em;
+			font-size:120%;
+			margin-top:0.28em;
+		}
+
+		.compContent{
+			position: absolute;
+			width: auto;
+			height: 9.2%;
+		}
+		.compContentDis{
+			opacity: 0.5;
+		}
+		.compContent0, .compContent1, .compContent2, .compContent3 {left: 3%;}
+		.compContent4, .compContent5, .compContent6, .compContent7{left: 35%;}
+		.compContent8, .compContent9, .compContent10, .compContent11,.compContent12{left: 62%;}
+		
+		.compContent0, .compContent4, .compContent8{top: 8%;}
+		.compContent1, .compContent5, .compContent9{top: 27%;}
+		.compContent2, .compContent6, .compContent10{top: 46%;}
+		.compContent3, .compContent7, .compContent11{top: 65%;}
+		.compContent12{top: 75%;}
+		
+    </style>
+	
+	<script>
+		//var audioPath = "pages/audio/Topic01/T01P01/T01P01";
+		var audioPath = ""
+		var currCue = 0;
+		
+		var updateContentArray = [
+			{time:"0", show:"", hide:"", event:"", transcript:""},
+			{time:"1", show:"", hide:"", event:"", transcript:""}			
+		];
+		function fnAudioFinishItemComp(){	
+			fnAudioFinishPageComp();
+			fnUpdatePageCompletionCounter(0);
+		}
+		
+		function fnCreateCompList(){
+			//Create compound list
+			var tempStr = "";
+			tempNo = LabXml.find("Compound").length;
+			totalCationIdArr = [];
+			totalAnionIdArr = [];
+			for(var i = 0; i<tempNo; i++){
+				//var compId = $(LabXml.find("Compound")[i]).attr("id");
+				var RelatedCoId = $(LabXml.find("Compound")[i]).attr("RelatedCompId");
+				var compoundObj = CompoundXml.find("Compound[id="+RelatedCoId+"]");
+				
+				totalCationIdArr.push(compoundObj.find("Cation").attr("IndexNo"));
+				totalAnionIdArr.push(compoundObj.find("Anion").attr("IndexNo"));
+				
+				if($(LabXml.find("Compound")[i]).attr("visited")){
+					//completed then add opacity
+					tempStr +='<div  class="compContent compContentDis compContent'+i+'"  relatedCoId='+RelatedCoId+'  labId='+i+'>' // compound content div open
+				}else{
+					tempStr +='<div  class="compContent compContent'+i+'"  relatedCoId='+RelatedCoId+'  labId='+i+'>' // compound content div open
+				}
+				if($(LabXml.find("Compound")[i]).attr("visited")){
+					//completed then remove mcqComp class
+					tempStr += '<div class="mcqNormal mcqDisable" id="radio_'+i+'" >' //MCQ button
+					tempStr +='</div>' //MCQ content div close
+				}else{
+					tempStr += '<div class="mcqComp mcqNormal " id="radio_'+i+'" >' //MCQ button
+					tempStr +='</div>' //MCQ content div close
+				}
+				if(LabXml.find("Lab").attr("IdentityShown").toLowerCase() == "no"){
+					//Unknown compound
+					IdentityShown = "no"
+					tempStr += '<div class="unkCompundText" >Unknown Compound '+(i+1)+'</div>' //class added for textalignment
+					solutionWindow = LabXml.find("Lab").attr("Conclusion").toLowerCase();
+				}else{
+					//Known compound
+					IdentityShown = "yes"
+					tempStr += '<div class="knownCompoundText" id="mcqText_'+i+'">'+compoundObj.find("Name").text()+'</div>';
+					//$(".radioText").append(".mcqComp")
+					solutionWindow = "no";
+				}
+				
+				
+				tempStr +='</div>' //compound content div close
+				
+				
+			}
+			$(".pgCompundContaier").html(tempStr);
+			initComp()
+		}
+		function initComp(){
+			$(".mcqComp").bind("click",function(){
+				
+				var tempStr = $(this).attr("id");
+				selectedCompoundId = Number(tempStr.split("_")[1]);
+				selectedCompoundId = selectedCompoundId + 1
+				$(".mcqComp").removeClass("mcqEnable").addClass("mcqNormal");
+				//$(this).find(".mcqComp").removeClass("mcqNormal").addClass("mcqEnable");
+				$(this).removeClass("mcqNormal").addClass("mcqEnable");
+				//var compoundObj = CompoundXml.find("Compound[CompId="+$(this).attr("relatedCoId")+"]");
+				var compoundObj = CompoundXml.find("Compound[CompId="+$(this).parent().attr("relatedCoId")+"]");
+				selectedCompoundObj = compoundObj;
+				//var labObj = $(LabXml.find("Compound")[$(this).attr("labId")]);
+				var labObj = $(LabXml.find("Compound")[$(this).parent().attr("labId")]);
+				selectedLabObj = labObj;
+				anionTest = "no";
+				cationTest = "no";
+				if(labObj.attr("AnionTest").toLowerCase() == "yes"){
+					anionTest = "yes";
+				}
+				if(labObj.attr("CationTest").toLowerCase() == "yes"){
+					cationTest = "yes";
+				}
+				$(".pgStartBtn").addClass("StartEnable");
+				$(".pgStartBtn").unbind("click");
+				$(".pgStartBtn").bind("click", function(){
+					if(anionTest=="yes" && cationTest=="yes"){
+						//alert("both");
+						fnJumpToPageByID("ions");
+					}else if(anionTest=="yes"){
+						//alert("anian");
+						fnLoadAnionPage();
+					}else if(cationTest=="yes"){
+						//alert("cation");
+						fnLoadCationPage();
+					}else{
+						//There is no method selected
+					}
+					
+				})
+			})
+		}
+		$(document).ready(function(){	
+			fnAudioFinishItemComp();
+			$(".pgSylText").html(LabXml.find("Syllabus").text());
+			$(".pgDateText").html(LabXml.find("Date").text());
+			$(".pgInstructionText").html(LabXml.find("Instruction").text());
+			if(CompoundXml.find("Publish").text()=="OP"){
+				$(".cmpLevelText").html("'O' Level Pure Chemistry");
+				userLevel = "OP"
+			}else if(CompoundXml.find("Publish").text()=="OS"){
+				$(".cmpLevelText").html("'O' Level Science(Chemistry)");
+				userLevel = "OS"
+			}else{
+				$(".cmpLevelText").html("'A' Level H2 Chemistry");
+				userLevel = "AC"
+			}
+			fnCreateCompList();
+		})
+		
+		</script>
+	</head>
+	
+	<body>
+		<div class="pg-pageContent" UNSELECTABLE = "on">
+			<!-- <div class="mockup"></div> -->
+			<!-- <div class="CLSSTXT">Page Under Development</div> -->
+		<!-- 	<div class="clsLogo"></div>  -->
+			<div class="clsPatch"></div>
+			<div class="welText">Welcome to the Qualitative Analysis (QA) Laboratory</div>
+			<!-- <div class="pgOst1">You are given samples of the below listed compound(s), in solution form, containing ion(s). You need to test these compound(s). You can test them in any order.</div> -->
+			<div class="pgOst2">Click on a compound which you want to test.</div>
+			<div class="cmpLevelText">'O' Level Pure Chemistry</div>
+			<div class="pgDate">
+				<div class="pgSylTitle">Date of Creation</div>
+				<div class="pgDateText"></div>
+			</div>
+			<div class="pgInstructionText"></div>
+			<!-- <div class="pgSyllabus">
+				<div class="pgSylTitle">Syllabus Information </div>
+				<div class="pgSylText"></div>
+			</div>
+			
+			<div class="pgInstruction">
+				<div class="pgSylTitle">Instruction for Student</div>
+			
+			</div>
+			<div class="pgPanelDivider"></div> -->
+			<div class="pgCompundContaier"></div>
+			<div class="pgStartBtn"><span class="startText">Start</span></div>
+		</div>
+	</body>
+</html>

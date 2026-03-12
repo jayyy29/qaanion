@@ -1,0 +1,283 @@
+#exit_popUp{
+	position: absolute;
+    background: url("../media/images/player/exit/exitpopup_bg.png") no-repeat;
+    background-size: 100% 100%;
+	width: 34.85%;
+	height: 37.65%;
+	top: 28.7%;
+	left: 26.8%;
+}
+#btnContainer
+{
+	position: relative;
+	height: 6.7%;
+	margin-top: 7.6%;
+    margin-left: 3.7%;
+	width: 10.5%;
+	font-weight: bold;
+}
+.ExitPopup
+{
+	position: absolute;
+	top: 0%;
+	left: 0%;
+	height:100%;
+	width:100%;
+}
+#exit_image{
+	width:10%;
+	height:20%;
+	margin-top:4%;
+	margin-left:45%;
+	font-weight:bold;
+	background: url("../media/images/player/exit/exit.jpg") no-repeat;
+	-moz-background-size:100% 100%; /* Old Firefox */
+	background-size:100% 100%;	
+}
+
+#exit_text{
+    font-size: 150%;
+    /* font-weight: bold; */
+    left: 5%;
+    width: 90%;
+    position: relative;
+    top: 31%;
+    cursor: default;
+    color: #070707;
+    text-align: center;
+}
+#exit_des{
+	font-size: 111%;
+	/* font-weight: bold; */
+	left: 16%;
+	position: relative;
+	top: 32%;
+	cursor: default;
+	color: #fff;
+	display:none;
+}
+
+#exit_yesBtn{
+	position: absolute;
+	background: url("../media/images/player/btn.png") no-repeat;
+    background-size: 100% 100%;
+    border-radius: 4px;
+    width: 19.73%;
+    height: 14.03%;
+    top: 53.6%;
+    left: 26%;
+    cursor: pointer;
+}
+.exit_yesBtnText{
+	position: absolute;
+    color: #ffffff;
+    width: 100%;
+    top: 16%;
+    vertical-align: middle;
+    font-size: 125%;
+    text-align: center;
+}
+.exit_NoBtnText{
+	position: absolute;
+    color: #ffffff;
+    width: 100%;
+    top: 16%;
+    vertical-align: middle;
+    font-size: 125%;
+    text-align: center;
+}
+
+#exit_yesBtn:hover .exit_yesBtnText{
+	/*background: url("../media/images/player/exit/btn_yes_over.png") no-repeat;
+    background-size: 100% 100%;*/
+	color: #ffed0f;
+}
+#exit_NoBtn:hover .exit_NoBtnText{
+	/*background: url("../media/images/player/exit/btn_no_over.png") no-repeat;
+    background-size: 100% 100%;*/
+	color: #ffed0f;
+}
+
+#exit_NoBtn{
+	position: absolute;
+	background: url("../media/images/player/btn.png") no-repeat;
+    background-size: 100% 100%;
+    border-radius: 4px;
+    width: 19.73%;
+    height: 14.03%;
+    top: 53.6%;
+    left: 51%;
+    cursor: pointer;
+}
+
+#exit_popUpContaier{
+	width:100%;
+	height:100%;
+	font-family: ArialRegular;	
+}
+		
+		
+#popupClose{    
+    font-size:20px;    
+    line-height:20px;    
+    position:absolute;  
+    right:6px;    
+    top:4px;    
+    font-weight:700;   
+    display:block;    
+	cursor:pointer;
+}
+
+#id_whiteSheenDiv {
+	position:absolute;
+	margin-top: 2px;
+	margin-left: 0px;	
+	width: 100%;
+	height: 100%;	
+}
+
+#help_popUp{
+	position: absolute;
+    top: 30%;
+    left: 0%;
+    margin: 0px auto;
+    right: 0%;
+    width: 33.516%;
+    height: 40%;
+	background-size: 100% 100%;
+}
+.exitBtn{
+	position: absolute;
+	background: url('../media/images/player/tip_close_up.png') no-repeat;
+	background-size: 100% 100%;
+        width: 11.656%;
+    height: 17.365%;
+    top: -2.4%;
+    left: 89.7%;
+    cursor: pointer;
+}
+.exitBtn:hover{
+	background: url('../media/images/player/tip_close_over.png') no-repeat;
+	background-size: 100% 100%;
+}
+.clssheading{
+	margin-top: 8%;
+	margin-left: 12%;
+	font-size: 187.2%;
+	font-family: ArialBold;
+}
+.clssdescription{
+	margin-top: 5%;
+    width: 80%;
+    margin-left: 11%;
+    font-family: ArialRegular;
+    font-size: 125%;
+	-ms-user-select: none;    
+}
+.helptext{
+	position:absolute;
+	background-color: #333333;
+	padding-top: 0.5%;
+	padding-bottom: 0.5%;
+	padding-left: 1%;
+	padding-right: 1%;
+	font: bold 12px MyriadProLight;
+	color:#FFFFFF;
+
+}
+.helptext1{
+	left:6%;
+	top:37.5%;
+	visibility: hidden;
+}
+.helptext2{
+	left:42%;
+	top:22.5%;
+	visibility: hidden;
+}
+.helptext3{
+	left:68%;
+	top:22.5%;
+	visibility: hidden;
+}
+.helptext4{
+	left:80%;
+	top:29%;
+	visibility: hidden;
+}
+.helptext5{
+	left:86%;
+	top:35.5%;
+	visibility: hidden;
+}
+.helptext6{
+	left:74%;
+	top:47.2%;
+	visibility: hidden;
+}
+
+.helptext7{
+	left:72%;
+	top:53.4%;
+	visibility: hidden;
+}
+
+.helptext8{
+	left:65%;
+	top:60%;
+	visibility: hidden;
+}
+.helptext9{
+	left:57%;
+	top:65.7%;
+	visibility: hidden;
+}
+.helptext10{
+	left:59%;
+	top:78.7%;
+	visibility: hidden;
+}
+.helptext11{
+	left:9%;
+	top:79.4%;
+	visibility: hidden;
+}
+.helptext12{
+	left:6%;
+	top:73%;
+	visibility: hidden;
+}
+
+.help_Inst{
+	position:absolute;
+	background-color: #FFFFFF;
+	padding-top: 1%;
+	padding-bottom: 1%;
+	padding-left: 3%;
+	padding-right: 3%;
+	font: bold 13px MyriadProLight;
+	color:#000000;
+	left:32%;
+	top:46.5%;
+	border-width:2px;
+	border-style:solid;
+	border-color:#CCCCCC;
+}
+
+/*iPad*/
+@media only screen 
+and (min-device-width : 768px) 
+and (max-device-width : 1024px) 
+and (orientation : portrait) {
+	#exit_NoBtn {
+		width: 32%;
+		height: 25.8%;
+		margin-left: 14%;
+	}
+	
+	#exit_yesBtn {
+		width: 32%;
+		height: 26.4%;
+		margin-left: 12%;
+	}
+}
